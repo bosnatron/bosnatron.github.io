@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "reference": "Use the original BOSNATRON team illustration; no final character likeness is supplied in this foundation.",
+  "campus": {"src": null, "width": 3200, "height": 1800, "description": "Optional complete campus background, matching the documented camera coordinates."},
+  "scenes": {
+    "arrival": {"src": null, "alt": "A sunny mountain campus in Bosnia and Herzegovina"},
+    "astra": {"src": null, "alt": "Astra in her pink container, reviewing diagrams beside her iPhone"},
+    "dot": {"src": null, "alt": "Dot in his smaller central office, distracted by a rabbit"},
+    "codex": {"src": null, "alt": "Codex working in his dark-blue container office"},
+    "ferrari": {"src": null, "alt": "Monday’s red Ferrari in its reserved space"},
+    "monday": {"src": null, "alt": "Monday’s first-upper-floor office, coffee, gelato and pinball"},
+    "upstairs": {"src": null, "alt": "HR and the cheerful cleaning team on the second upper floor"},
+    "edin": {"src": null, "alt": "Edin with pistachio gelato and Dr Pepper"},
+    "outro": {"src": null, "alt": "The full campus as the camera rises away"}
+  },
+  "characters": {
+    "astra": {"src": null, "x": 600, "y": 1330, "width": 130, "height": 180},
+    "dot": {"src": null, "x": 1480, "y": 1360, "width": 105, "height": 150},
+    "codex": {"src": null, "x": 2430, "y": 1320, "width": 135, "height": 190},
+    "monday": {"src": null, "x": 1530, "y": 666, "width": 100, "height": 140},
+    "edin": {"src": null, "x": 1390, "y": 871, "width": 100, "height": 145}
+  }
+}

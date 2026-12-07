@@ -1,0 +1,4 @@
+animation/tests/output/
+__pycache__/
+*.pyc
+node_modules/

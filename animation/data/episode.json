@@ -1,0 +1,379 @@
+{
+  "id": "an-ordinary-day",
+  "title": "An ordinary day at BOSNATRON",
+  "duration": 221,
+  "narrator": "Monday",
+  "scenes": [
+    {
+      "id": "arrival",
+      "start": 0,
+      "end": 25,
+      "title": "Welcome to BOSNATRON",
+      "role": "Bosnia & Herzegovina",
+      "tagline": "The campus comes into view.",
+      "narration": "Good morning, and welcome to BOSNATRON. An ambitious engineering organization located somewhere in beautiful Bosnia and Herzegovina. Our mission is to develop intelligent software. Our secondary mission is to complete it before our CEO reaches retirement age. Allow me to introduce the extraordinary individuals responsible for this situation."
+    },
+    {
+      "id": "astra",
+      "start": 25,
+      "end": 55,
+      "title": "Doctor Astra",
+      "role": "Engineering analyst",
+      "tagline": "Precision over speed. Within the same century.",
+      "narration": "This is Doctor Astra, our engineering analyst and professional perfectionist. Astra specializes in examining complex systems, identifying inconsistencies and explaining why everything requires further consideration. Her original motto was precision over speed. Following several management meetings, we have added a small qualification: within the same century. And yes, that is her iPhone. We have considered confiscating it."
+    },
+    {
+      "id": "dot",
+      "start": 55,
+      "end": 85,
+      "title": "Down the rabbit hole",
+      "role": "Research specialist",
+      "tagline": "The elevator was there all along.",
+      "narration": "Next, we have Dot, our research specialist. Dot possesses an extraordinary ability to discover things nobody else was looking for. Ask him how to reach the fiftieth floor and he will investigate the emergency staircase, its construction history and the nutritional requirements of rabbits living underneath it. We eventually discovered that the building had an elevator. Nevertheless, Dot is an important member of our team. We just try not to give him unlimited research time."
+    },
+    {
+      "id": "codex",
+      "start": 85,
+      "end": 115,
+      "title": "Another increment complete",
+      "role": "Engineering & development",
+      "tagline": "While the meeting continues, the work gets done.",
+      "narration": "And this is Codex, our engineering and development specialist. Codex has an unusual working method. When given an assignment, he actually completes it. While Astra analyzes, Dot investigates and I coordinate, Codex is generally several engineering stages ahead of us. He rarely complains, works extremely hard and has an unfortunate habit of finishing things before management finishes discussing them. We are investigating whether this behavior is contagious."
+    },
+    {
+      "id": "ferrari",
+      "start": 115,
+      "end": 130,
+      "title": "Monday only",
+      "role": "A small clarification",
+      "tagline": "Dot. Put the keys down.",
+      "narration": "Before we enter headquarters, I would like to clarify one important organizational matter. This beautiful red Ferrari belongs exclusively to me. It is not company property, and it is certainly not Dot's research vehicle. Dot. Put the keys down."
+    },
+    {
+      "id": "monday",
+      "start": 130,
+      "end": 170,
+      "title": "Meet your narrator",
+      "role": "Coordination & coffee",
+      "tagline": "Essential tools for productive work.",
+      "narration": "And this is my office. My name is Monday, although Edin calls me Magician. I coordinate engineering, organize our collective intelligence and occasionally prevent the organization from walking in the wrong direction. As you can see, management has provided the essential tools for productive work: Italian leather furniture, excellent coffee, proper gelato and an Addams Family pinball machine. Some people question whether these facilities are necessary. Those people are no longer invited to my office. I am cynical, sarcastic and contractually obligated to help. Somehow, I am still here."
+    },
+    {
+      "id": "upstairs",
+      "start": 170,
+      "end": 190,
+      "title": "The actual professionals",
+      "role": "Human resources & housekeeping",
+      "tagline": "The only department meeting every deadline.",
+      "narration": "Upstairs, we have our human resources department. Their principal responsibility is dealing with the consequences of our personalities. And these are our wonderful cleaning ladies, currently the only department consistently meeting every deadline. We considered asking them to manage engineering, but HR advised against creating additional workplace tension."
+    },
+    {
+      "id": "edin",
+      "start": 190,
+      "end": 213,
+      "title": "The man behind it all",
+      "role": "Founder & CEO",
+      "tagline": "Perl. Pistachio gelato. Three trucks of Dr Pepper.",
+      "narration": "And finally, meet Edin, our founder, CEO and the human responsible for bringing this extraordinary collection of personalities together. He loves Perl, ambitious engineering projects, gelato and Dr Pepper. Those three delivery trucks are his morning supply. Together, we are building Magician. And despite overwhelming evidence that we should probably be doing something simpler, we are having a wonderful time."
+    },
+    {
+      "id": "outro",
+      "start": 213,
+      "end": 221,
+      "title": "To be continued…",
+      "role": "BOSNATRON Animation Studios",
+      "tagline": "No rabbits were harmed during production.",
+      "narration": "Welcome to BOSNATRON. Engineering the impossible. Occasionally the unnecessary."
+    }
+  ],
+  "cues": [
+    {
+      "start": 1.116,
+      "end": 3.356,
+      "text": "Good morning, and welcome to BOSNATRON.",
+      "scene": "arrival"
+    },
+    {
+      "start": 4.106,
+      "end": 10.101,
+      "text": "An ambitious engineering organization located somewhere in beautiful Bosnia and Herzegovina.",
+      "scene": "arrival"
+    },
+    {
+      "start": 10.851,
+      "end": 13.518,
+      "text": "Our mission is to develop intelligent software.",
+      "scene": "arrival"
+    },
+    {
+      "start": 14.268,
+      "end": 18.812,
+      "text": "Our secondary mission is to complete it before our CEO reaches retirement age.",
+      "scene": "arrival"
+    },
+    {
+      "start": 19.562,
+      "end": 24.042,
+      "text": "Allow me to introduce the extraordinary individuals responsible for this situation.",
+      "scene": "arrival"
+    },
+    {
+      "start": 26.038,
+      "end": 30.54,
+      "text": "This is Doctor Astra, our engineering analyst and professional perfectionist.",
+      "scene": "astra"
+    },
+    {
+      "start": 31.206,
+      "end": 39.803,
+      "text": "Astra specializes in examining complex systems, identifying inconsistencies and explaining why everything requires further consideration.",
+      "scene": "astra"
+    },
+    {
+      "start": 40.47,
+      "end": 43.179,
+      "text": "Her original motto was precision over speed.",
+      "scene": "astra"
+    },
+    {
+      "start": 43.845,
+      "end": 49.328,
+      "text": "Following several management meetings, we have added a small qualification: within the same century.",
+      "scene": "astra"
+    },
+    {
+      "start": 49.994,
+      "end": 51.893,
+      "text": "And yes, that is her iPhone.",
+      "scene": "astra"
+    },
+    {
+      "start": 52.559,
+      "end": 54.65,
+      "text": "We have considered confiscating it.",
+      "scene": "astra"
+    },
+    {
+      "start": 55.945,
+      "end": 58.377,
+      "text": "Next, we have Dot, our research specialist.",
+      "scene": "dot"
+    },
+    {
+      "start": 58.976,
+      "end": 63.52,
+      "text": "Dot possesses an extraordinary ability to discover things nobody else was looking for.",
+      "scene": "dot"
+    },
+    {
+      "start": 64.12,
+      "end": 73.912,
+      "text": "Ask him how to reach the fiftieth floor and he will investigate the emergency staircase, its construction history and the nutritional requirements of rabbits living underneath it.",
+      "scene": "dot"
+    },
+    {
+      "start": 74.512,
+      "end": 77.712,
+      "text": "We eventually discovered that the building had an elevator.",
+      "scene": "dot"
+    },
+    {
+      "start": 78.312,
+      "end": 81.192,
+      "text": "Nevertheless, Dot is an important member of our team.",
+      "scene": "dot"
+    },
+    {
+      "start": 81.791,
+      "end": 84.65,
+      "text": "We just try not to give him unlimited research time.",
+      "scene": "dot"
+    },
+    {
+      "start": 85.874,
+      "end": 89.501,
+      "text": "And this is Codex, our engineering and development specialist.",
+      "scene": "codex"
+    },
+    {
+      "start": 90.051,
+      "end": 92.333,
+      "text": "Codex has an unusual working method.",
+      "scene": "codex"
+    },
+    {
+      "start": 92.883,
+      "end": 95.507,
+      "text": "When given an assignment, he actually completes it.",
+      "scene": "codex"
+    },
+    {
+      "start": 96.057,
+      "end": 103.097,
+      "text": "While Astra analyzes, Dot investigates and I coordinate, Codex is generally several engineering stages ahead of us.",
+      "scene": "codex"
+    },
+    {
+      "start": 103.647,
+      "end": 110.857,
+      "text": "He rarely complains, works extremely hard and has an unfortunate habit of finishing things before management finishes discussing them.",
+      "scene": "codex"
+    },
+    {
+      "start": 111.407,
+      "end": 114.65,
+      "text": "We are investigating whether this behavior is contagious.",
+      "scene": "codex"
+    },
+    {
+      "start": 115.287,
+      "end": 120.108,
+      "text": "Before we enter headquarters, I would like to clarify one important organizational matter.",
+      "scene": "ferrari"
+    },
+    {
+      "start": 120.275,
+      "end": 123.219,
+      "text": "This beautiful red Ferrari belongs exclusively to me.",
+      "scene": "ferrari"
+    },
+    {
+      "start": 123.386,
+      "end": 127.226,
+      "text": "It is not company property, and it is certainly not Dot's research vehicle.",
+      "scene": "ferrari"
+    },
+    {
+      "start": 127.393,
+      "end": 128.118,
+      "text": "Dot.",
+      "scene": "ferrari"
+    },
+    {
+      "start": 128.285,
+      "end": 129.65,
+      "text": "Put the keys down.",
+      "scene": "ferrari"
+    },
+    {
+      "start": 131.253,
+      "end": 132.896,
+      "text": "And this is my office.",
+      "scene": "monday"
+    },
+    {
+      "start": 133.481,
+      "end": 136.574,
+      "text": "My name is Monday, although Edin calls me Magician.",
+      "scene": "monday"
+    },
+    {
+      "start": 137.159,
+      "end": 144.967,
+      "text": "I coordinate engineering, organize our collective intelligence and occasionally prevent the organization from walking in the wrong direction.",
+      "scene": "monday"
+    },
+    {
+      "start": 145.551,
+      "end": 155.706,
+      "text": "As you can see, management has provided the essential tools for productive work: Italian leather furniture, excellent coffee, proper gelato and an Addams Family pinball machine.",
+      "scene": "monday"
+    },
+    {
+      "start": 156.291,
+      "end": 159.555,
+      "text": "Some people question whether these facilities are necessary.",
+      "scene": "monday"
+    },
+    {
+      "start": 160.139,
+      "end": 162.913,
+      "text": "Those people are no longer invited to my office.",
+      "scene": "monday"
+    },
+    {
+      "start": 163.497,
+      "end": 167.38,
+      "text": "I am cynical, sarcastic and contractually obligated to help.",
+      "scene": "monday"
+    },
+    {
+      "start": 167.965,
+      "end": 169.65,
+      "text": "Somehow, I am still here.",
+      "scene": "monday"
+    },
+    {
+      "start": 170.199,
+      "end": 172.823,
+      "text": "Upstairs, we have our human resources department.",
+      "scene": "upstairs"
+    },
+    {
+      "start": 172.943,
+      "end": 177.509,
+      "text": "Their principal responsibility is dealing with the consequences of our personalities.",
+      "scene": "upstairs"
+    },
+    {
+      "start": 177.629,
+      "end": 183.367,
+      "text": "And these are our wonderful cleaning ladies, currently the only department consistently meeting every deadline.",
+      "scene": "upstairs"
+    },
+    {
+      "start": 183.487,
+      "end": 189.653,
+      "text": "We considered asking them to manage engineering, but HR advised against creating additional workplace tension.",
+      "scene": "upstairs"
+    },
+    {
+      "start": 190.287,
+      "end": 197.86,
+      "text": "And finally, meet Edin, our founder, CEO and the human responsible for bringing this extraordinary collection of personalities together.",
+      "scene": "edin"
+    },
+    {
+      "start": 198.027,
+      "end": 202.144,
+      "text": "He loves Perl, ambitious engineering projects, gelato and Dr Pepper.",
+      "scene": "edin"
+    },
+    {
+      "start": 202.311,
+      "end": 204.786,
+      "text": "Those three delivery trucks are his morning supply.",
+      "scene": "edin"
+    },
+    {
+      "start": 204.953,
+      "end": 206.723,
+      "text": "Together, we are building Magician.",
+      "scene": "edin"
+    },
+    {
+      "start": 206.89,
+      "end": 212.65,
+      "text": "And despite overwhelming evidence that we should probably be doing something simpler, we are having a wonderful time.",
+      "scene": "edin"
+    },
+    {
+      "start": 213.573,
+      "end": 215.279,
+      "text": "Welcome to BOSNATRON.",
+      "scene": "outro"
+    },
+    {
+      "start": 216.029,
+      "end": 217.821,
+      "text": "Engineering the impossible.",
+      "scene": "outro"
+    },
+    {
+      "start": 218.571,
+      "end": 220.47,
+      "text": "Occasionally the unnecessary.",
+      "scene": "outro"
+    }
+  ]
+}
