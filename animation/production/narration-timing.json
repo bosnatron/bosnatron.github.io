@@ -1,0 +1,72 @@
+{
+  "voice": "bf_emma",
+  "kind": "Synthetic narration study; replaceable final performance",
+  "model": "Kokoro 1.0 int8 / model-files-v1.1",
+  "engine": "kokoro-onnx 0.6.0",
+  "duration": 221,
+  "scenes": [
+    {
+      "scene": "arrival",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 19.925,
+      "lastWordAt": 24.042
+    },
+    {
+      "scene": "astra",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 25.28,
+      "lastWordAt": 54.65
+    },
+    {
+      "scene": "dot",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 25.707,
+      "lastWordAt": 84.65
+    },
+    {
+      "scene": "codex",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 26.027,
+      "lastWordAt": 114.65
+    },
+    {
+      "scene": "ferrari",
+      "voice": "bf_emma",
+      "speed": 1.122,
+      "spokenSeconds": 13.696,
+      "lastWordAt": 129.65
+    },
+    {
+      "scene": "monday",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 34.304,
+      "lastWordAt": 169.65
+    },
+    {
+      "scene": "upstairs",
+      "voice": "bf_emma",
+      "speed": 1.097,
+      "spokenSeconds": 19.093,
+      "lastWordAt": 189.653
+    },
+    {
+      "scene": "edin",
+      "voice": "bf_emma",
+      "speed": 1.089,
+      "spokenSeconds": 21.696,
+      "lastWordAt": 212.65
+    },
+    {
+      "scene": "outro",
+      "voice": "bf_emma",
+      "speed": 1.0,
+      "spokenSeconds": 5.397,
+      "lastWordAt": 220.47
+    }
+  ]
+}

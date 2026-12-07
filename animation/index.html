@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171c18">
+  <meta name="description" content="An ordinary day at BOSNATRON. A short animated workplace comedy, narrated by Monday.">
+  <title>An ordinary day at BOSNATRON — Animation Studios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#episode">Skip to episode</a>
+  <header class="site-header">
+    <a class="brand" href="../" aria-label="BOSNATRON home"><span class="brand-mark" aria-hidden="true">B<span>✦</span></span><span>BOSNATRON<small>ANIMATION STUDIOS</small></span></a>
+    <span class="header-note">A little intelligence.<br>A lot of personality.</span>
+    <a class="home-link" href="../" aria-label="Back to BOSNATRON">Back to BOSNATRON <span aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M5 19L19 5M6 5h13v13" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></span></a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <div><p class="eyebrow"><span></span> THE BOSNATRON CHRONICLES · EPISODE 01</p><h1 id="page-title">An ordinary day.<br><em>Extraordinary people.</em></h1></div>
+      <div class="intro-note"><span class="small-star" aria-hidden="true"><svg viewBox="0 0 32 32" width="28" height="28"><path d="M16 1v30M1 16h30M5 5l22 22M5 27L27 5" stroke="currentColor" stroke-width="2"/></svg></span><p>Welcome to our little corner of Bosnia and Herzegovina. The coffee is excellent. The engineering is… ongoing.</p><span class="work-label">WORK IN PROGRESS · ARTWORK TO FOLLOW</span></div>
+    </section>
+
+    <section id="episode" class="episode" aria-label="Animated episode player" tabindex="-1">
+      <div class="viewer" id="viewer">
+        <div class="screen" id="screen" aria-label="Animated campus and camera sequence">
+          <svg id="stage" viewBox="0 0 3200 1800" role="img" aria-labelledby="stage-title"><title id="stage-title">BOSNATRON campus layout animation</title></svg>
+          <img id="scene-art" class="scene-art" alt="" hidden>
+          <div class="vignette" aria-hidden="true"></div>
+          <div class="screen-meta"><span>BS / 001</span><span id="shot-count">01 — 09</span></div>
+          <div class="title-card" id="title-card"><span class="card-eyebrow">BOSNATRON ANIMATION STUDIOS PRESENTS</span><h2>Welcome to<br><em>BOSNATRON.</em></h2><p>Engineering the impossible.<br>Occasionally the unnecessary.</p></div>
+          <button class="start-button" id="start-button" type="button" aria-label="Play episode"><span aria-hidden="true">▶</span><span>Watch the episode<small>3 MIN 41 SEC · NARRATED BY MONDAY</small></span></button>
+          <div class="shot-label" id="shot-label" hidden><span id="shot-role"></span><strong id="shot-title"></strong></div>
+          <div class="end-card" id="end-card" hidden><p>BOSNATRON ANIMATION STUDIOS</p><h2>To be continued<span>…</span></h2><small>No rabbits were harmed during production.</small></div>
+          <span class="layout-label" id="layout-label">CAMPUS LAYOUT STUDY</span>
+        </div>
+        <div class="captions" id="captions"><span id="caption-text"></span></div>
+        <div class="controls">
+          <label class="sr-only" for="progress">Episode progress</label>
+          <input class="progress" id="progress" type="range" min="0" max="221" value="0" step="0.1" aria-valuetext="0:00 of 3:41">
+          <div class="control-row">
+            <button id="play" class="icon-button main-play" type="button" aria-label="Play" title="Play (Space)">▶</button>
+            <button id="replay" class="icon-button" type="button" aria-label="Replay from beginning" title="Replay">↺</button>
+            <span class="time"><span id="elapsed">0:00</span><span class="time-divider"> / </span>3:41</span>
+            <span class="control-spacer"></span>
+            <button id="mute" class="icon-button" type="button" aria-label="Mute" title="Mute (M)">♪</button>
+            <label class="sr-only" for="volume">Volume</label><input id="volume" class="volume" type="range" min="0" max="100" value="80">
+            <button id="captions-toggle" class="icon-button text-button" type="button" aria-label="English subtitles" aria-pressed="true" title="Subtitles (C)">CC</button>
+            <button id="fullscreen" class="icon-button" type="button" aria-label="Enter fullscreen" title="Fullscreen (F)">⛶</button>
+          </div>
+        </div>
+      </div>
+      <audio id="soundtrack" preload="metadata" src="assets/episode-mix.mp3"></audio>
+      <div class="player-message" id="message" role="status" hidden><span id="message-text"></span><button id="silent-play" type="button" hidden>Watch without audio</button><button id="retry-audio" type="button" hidden>Retry audio</button></div>
+      <p class="sr-only" id="player-status" aria-live="polite"></p>
+      <div class="episode-caption"><div><span class="episode-number">01</span><span><strong>An ordinary day at BOSNATRON</strong><small>A workplace comedy. Allegedly.</small></span></div><label class="motion-choice"><input id="reduce-motion" type="checkbox"> Reduce motion</label></div>
+    </section>
+
+    <section class="chapters-section" aria-labelledby="chapters-title"><div class="section-line"><h2 id="chapters-title">Meet the team. Explore the campus.</h2><span>CHOOSE A SCENE <span aria-hidden="true">↓</span></span></div><nav id="chapters" class="chapters" aria-label="Episode scenes"></nav></section>
+    <div class="below-player"><p><span class="note-dot"></span> The camera, sound and timing are ready to explore. Final character artwork is being prepared from the original team illustration. Monday’s voice is a synthetic narration study.</p><details id="transcript"><summary>Read Monday’s script <span aria-hidden="true">＋</span></summary><div id="transcript-body"></div><p><a href="assets/subtitles.en.vtt" download>Download English subtitles</a> · <a href="assets/monday-narration.mp3" download>Download narration study</a></p></details></div>
+  </main>
+  <footer><a href="../">BOSNATRON</a><p>Made with ambition, coffee and a suspicious number of Dr Pepper deliveries.</p><span>BOSNIA & HERZEGOVINA</span></footer>
+  <noscript><p class="noscript">JavaScript is needed for the animated camera. <a href="assets/monday-narration.mp3">Listen to Monday’s narration</a> or <a href="production/original-brief.txt">read the episode script</a>.</p></noscript>
+  <script type="module" src="player.js"></script>
+</body>
+</html>

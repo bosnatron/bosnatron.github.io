@@ -1,0 +1,11 @@
+{
+  "name": "bosnatron-animation-player",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/timeline.test.mjs",
+    "test:browser": "node tests/player.test.cjs"
+  },
+  "devDependencies": {"playwright": "1.62.1"}
+}
