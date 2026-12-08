@@ -118,8 +118,6 @@
     }
     .download-action { color: #B5E8B8; background: #29412E; border-color: #618C6B; }
     .download-status { color: #91B998; }
-    .linux-next { color: #A7F5B4; border-color: rgba(153, 227, 168, .75); }
-    .linux-next:hover, .linux-next:focus-visible { background: rgba(105, 184, 111, .18); }
     .credit { color: #99C5A0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
     .magnifier { background: rgba(30, 40, 34, .97); border-color: rgba(128, 207, 145, .66); }
     .magnified-credit { color: #99C5A0; font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
@@ -147,21 +145,27 @@
     }
     .linux-back:hover, .linux-back:focus-visible { background: rgba(105, 184, 111, .18); }
     .topic-bar { padding-left: 86px; }
-    .linux-next {
-      position: absolute; top: 17px; right: 22px; z-index: 6;
-      display: flex; align-items: center; justify-content: center;
-      width: 48px; height: 48px; border: 1px solid rgba(242,207,115,.65);
-      border-radius: 50%; color: #F2CF73; text-decoration: none;
-      font: 34px/1 Arial, sans-serif; pointer-events: auto;
+    .about-link {
+      position: absolute; top: 17px; right: 83px; z-index: 6;
+      display: inline-flex; align-items: center; justify-content: center;
+      box-sizing: border-box; min-height: 48px; padding: 0 13px;
+      border: 1px solid rgba(242,207,115,.65); border-radius: 24px;
+      color: #F2CF73; text-decoration: none; white-space: nowrap;
+      font: 700 12px/1 Arial, sans-serif; letter-spacing: .09em;
+      pointer-events: auto;
     }
-    .linux-next:hover, .linux-next:focus-visible { background: rgba(242,207,115,.17); }
+    .about-link:hover, .about-link:focus-visible { background: rgba(242,207,115,.17); }
+    @media (max-width: 410px) {
+      .about-link { top: calc(100% + 8px); right: 22px; min-height: 44px; background: #D40000; }
+      .about-link:hover, .about-link:focus-visible { background: #A90000; }
+    }
   </style>
 </head>
 <body>
   <div class="sunlight" aria-hidden="true"></div>
   <header class="topic-bar" aria-label="Bright Vale project testing header">
     <a class="linux-back" href="index.html" aria-label="Back to Windows testing page" title="Back to Windows page">←</a>
-    <a class="linux-next" href="magician-office.html" aria-label="Go to Magician Office" title="Magician Office">→</a>
+    <a class="about-link" href="about.html">ABOUT US</a>
     <h1 class="topic-heading">EDIN'S PROJECT</h1>
     <p class="topic-details"><span>BRIGHT VALE</span><span>PERSONAL ASSISTANT</span><span>LINUX TEST EDITION 2026</span></p>
   </header>
