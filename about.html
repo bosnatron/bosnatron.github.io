@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D40000">
+  <title>About Us | BOSNATRON</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-block-size: 100svh;
+      display: grid; grid-template-rows: auto 1fr;
+      background-color: #E4B749;
+      background-image:
+        linear-gradient(to right, rgba(90, 61, 26, .085) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(90, 61, 26, .085) 1px, transparent 1px);
+      background-size: 8px 8px;
+    }
+    header {
+      padding: 18px clamp(16px, 4vw, 40px);
+      background: #D40000; color: #F2CF73;
+      box-shadow: 0 2px 8px rgba(60, 29, 12, .15);
+    }
+    h1 {
+      margin: 0; letter-spacing: .06em;
+      font: 300 clamp(20px, 3.15vw, 30px)/1.2 "Helvetica Neue", "Segoe UI Light", Arial, sans-serif;
+    }
+    main { display: grid; place-items: center; padding: clamp(12px, 3vw, 32px); }
+    video {
+      display: block; width: min(100%, 1400px); height: auto; aspect-ratio: 16 / 9;
+      max-height: 78vh; max-block-size: 78svh;
+      object-fit: contain; background: #171410; border-radius: 10px;
+      border: 1px solid rgba(90, 61, 26, .55);
+      box-shadow: 0 8px 25px rgba(60, 29, 12, .2);
+    }
+    video:fullscreen { width: 100%; max-width: none; max-height: none; border: 0; border-radius: 0; }
+  </style>
+</head>
+<body>
+  <header><h1>ABOUT US</h1></header>
+  <main>
+    <video controls playsinline preload="metadata" poster="opening-poster.jpg"
+           width="1920" height="1080" aria-label="BOSNATRON animated introduction">
+      <source src="bosnatron-opening.mp4" type="video/mp4">
+      Your browser cannot play this video.
+    </video>
+  </main>
+</body>
+</html>

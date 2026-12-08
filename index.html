@@ -32,6 +32,20 @@
       font: 34px/1 Arial, sans-serif; pointer-events: auto;
     }
     .linux-next:hover, .linux-next:focus-visible { background: rgba(242,207,115,.17); }
+    .about-link {
+      position: absolute; top: 17px; right: 83px; z-index: 6;
+      display: inline-flex; align-items: center; justify-content: center;
+      box-sizing: border-box; min-height: 48px; padding: 0 13px;
+      border: 1px solid rgba(242,207,115,.65); border-radius: 24px;
+      color: #F2CF73; text-decoration: none; white-space: nowrap;
+      font: 700 12px/1 Arial, sans-serif; letter-spacing: .09em;
+      pointer-events: auto;
+    }
+    .about-link:hover, .about-link:focus-visible { background: rgba(242,207,115,.17); }
+    @media (max-width: 410px) {
+      .about-link { top: calc(100% + 8px); right: 22px; min-height: 44px; background: #D40000; }
+      .about-link:hover, .about-link:focus-visible { background: #A90000; }
+    }
     .topic-heading {
       margin: 0; color: #F2CF73;
       font: 200 clamp(20px, 3.15vw, 30px)/1 "Helvetica Neue", "Segoe UI Light", "Arial", sans-serif;
@@ -109,6 +123,7 @@
   <div class="sunlight" aria-hidden="true"></div>
   <header class="topic-bar" aria-label="Bright Vale project testing header">
     <a class="linux-next" href="linux.html" aria-label="Go to Linux testing page" title="Linux testing page">→</a>
+    <a class="about-link" href="about.html">ABOUT US</a>
     <h1 class="topic-heading">EDIN'S PROJECT</h1>
     <p class="topic-details"><span>BRIGHT VALE</span><span>PERSONAL ASSISTANT</span><span>MICROSOFT TEST EDITION 2026</span></p>
   </header>
