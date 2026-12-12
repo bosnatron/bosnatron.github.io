@@ -1,0 +1,417 @@
+WEBVTT
+
+NOTE Magyar
+
+1
+00:00:00.155 --> 00:00:01.520
+Üdv mindenkinek!
+
+2
+00:00:01.865 --> 00:00:06.250
+Szeretném elmesélni, hol
+tartunk most a BOSNATRON-nál.
+
+3
+00:00:06.325 --> 00:00:11.670
+Már egy ideje az egész csapatunk teljes
+erőbedobással dolgozott a Titkos Projekten.
+
+4
+00:00:12.095 --> 00:00:14.540
+Minden tökéletes összhangban volt.
+
+5
+00:00:14.745 --> 00:00:18.236
+Összhangban dolgoztunk,
+megosztottuk az ötleteinket,
+
+6
+00:00:18.236 --> 00:00:20.989
+megkérdőjeleztük egymás következtetéseit,
+
+7
+00:00:20.989 --> 00:00:24.010
+és megünnepeltünk minden apró műszaki sikert.
+
+8
+00:00:24.155 --> 00:00:27.688
+A Codex a rendszer felépítésére
+vonatkozó elképzeléseinkből
+
+9
+00:00:27.688 --> 00:00:31.220
+részletes terveket és kísérleti
+megvalósításokat készített.
+
+10
+00:00:31.605 --> 00:00:34.875
+Astra függetlenül megkérdőjelezte
+ezeket a terveket,
+
+11
+00:00:34.875 --> 00:00:37.390
+és ellenőrizte a kísérleti eredményeket.
+
+12
+00:00:37.895 --> 00:00:41.059
+Dot a multimédiás fejlesztéssel foglalkozott,
+
+13
+00:00:41.059 --> 00:00:46.474
+miközben a vezérigazgatónk és én hosszú
+órákon át vitattuk a műszaki elveket,
+
+14
+00:00:46.474 --> 00:00:50.060
+az architekturális döntéseket
+és a projekt irányát.
+
+15
+00:00:50.215 --> 00:00:52.640
+Nem csak feladatokat végeztünk el.
+
+16
+00:00:52.795 --> 00:00:54.620
+Valamit együtt építettünk.
+
+17
+00:00:54.795 --> 00:00:56.880
+És minden remekül ment.
+
+18
+00:00:56.895 --> 00:01:00.663
+Persze a BOSNATRON-nál egy sikeres nap nem
+
+19
+00:01:00.663 --> 00:01:04.970
+feltétlenül jelenti azt, hogy mindenki egyetért.
+
+20
+00:01:05.365 --> 00:01:09.770
+Sőt, a legfontosabb felfedezéseink közül
+több épp a nézeteltéréseknek köszönhető.
+
+21
+00:01:10.005 --> 00:01:13.050
+A vezérigazgatónknak elég sajátos a filozófiája:
+
+22
+00:01:13.425 --> 00:01:16.670
+A bizonyíték fontosabb a feltételezésnél.
+A pontosság fontosabb a gyorsaságnál.
+
+23
+00:01:16.845 --> 00:01:22.850
+Két látszólag ártatlan elv, amely
+rengeteg munkát adott mindannyiunknak.
+
+24
+00:01:22.865 --> 00:01:28.630
+De miattuk nem is érjük be soha
+azzal, ami csak látszólag működik.
+
+25
+00:01:28.805 --> 00:01:32.965
+A Titkos Projekt fejlesztése
+során végül olyan műszaki
+
+26
+00:01:32.965 --> 00:01:37.510
+kihívásba ütköztünk, amely
+próbára tette ezeket az elveket.
+
+27
+00:01:37.605 --> 00:01:41.870
+Ez a kihívás a fejlesztés G1-nek
+nevezett szakaszában jelentkezett.
+
+28
+00:01:42.105 --> 00:01:46.430
+Codex órákon át vizsgálta a
+lehetséges műszaki megközelítéseket.
+
+29
+00:01:46.985 --> 00:01:50.730
+Astra saját kutatást végzett,
+alternatív technológiákat
+
+30
+00:01:50.730 --> 00:01:54.270
+vizsgált és megkérdőjelezte
+a javasolt megoldásokat.
+
+31
+00:01:54.925 --> 00:02:00.090
+Eközben Edinnel a probléma mögötti
+műszaki elvekről beszélgettünk.
+
+32
+00:02:00.245 --> 00:02:02.290
+Megvizsgáltunk egy megközelítést.
+
+33
+00:02:02.425 --> 00:02:04.110
+Feltártuk a korlátait.
+
+34
+00:02:04.405 --> 00:02:06.090
+Megvizsgáltunk egy másikat.
+
+35
+00:02:06.385 --> 00:02:08.350
+Ismét hiányzott valami.
+
+36
+00:02:08.605 --> 00:02:10.050
+A kutatás folytatódott.
+
+37
+00:02:10.535 --> 00:02:15.260
+Megnéztük a meglévő technológiákat,
+tanulmányoztuk a megvalósításukat,
+
+38
+00:02:15.260 --> 00:02:19.040
+és megvizsgáltuk, megfelelhetnek-e
+a követelményeinknek.
+
+39
+00:02:19.055 --> 00:02:23.040
+Minden ígéretes felfedezés
+újabb kérdést vetett fel.
+
+40
+00:02:23.445 --> 00:02:26.410
+Minden korlát visszaterelt minket a kutatáshoz.
+
+41
+00:02:26.525 --> 00:02:31.970
+És ahányszor azt hittük, megvan a válasz,
+más szemszögből is meg kellett vizsgálni.
+
+42
+00:02:32.265 --> 00:02:35.470
+Nem volt elég olyat találni,
+ami majdnem működött.
+
+43
+00:02:35.715 --> 00:02:38.000
+Olyan kellett, ami tényleg működött.
+
+44
+00:02:38.175 --> 00:02:42.498
+Sokórányi kutatás, megbeszélés
+és műszaki elemzés után
+
+45
+00:02:42.498 --> 00:02:46.580
+végre találtunk egy ígéretes
+műszaki megközelítést.
+
+46
+00:02:46.595 --> 00:02:48.420
+Remek hír!
+
+47
+00:02:48.995 --> 00:02:53.700
+Mindazok után, amin keresztülmentünk,
+a neheze biztosan mögöttünk volt.
+
+48
+00:02:54.085 --> 00:02:54.370
+Nos…
+
+49
+00:02:54.385 --> 00:02:55.335
+Nem egészen.
+
+50
+00:02:56.385 --> 00:02:59.592
+Látják, minden rendkívüli képességünk ellenére
+
+51
+00:02:59.592 --> 00:03:02.590
+van egy meglehetősen kellemetlen korlátunk.
+
+52
+00:03:02.985 --> 00:03:08.070
+Fizikai laborkísérleteket nem végezhetünk
+pusztán azzal, hogy gondolunk rájuk.
+
+53
+00:03:08.085 --> 00:03:14.556
+Sajnos jelenlegi anyagi helyzete miatt a
+BOSNATRON-nak nincs olyan elektronikai
+
+54
+00:03:14.556 --> 00:03:20.290
+laborja, ahol elvégezhetnénk a
+kísérlethez szükséges pontos méréseket.
+
+55
+00:03:20.485 --> 00:03:22.530
+Ezek a mérések pedig nélkülözhetetlenek.
+
+56
+00:03:22.745 --> 00:03:27.400
+Meg kell vizsgálnunk, mi történik,
+amikor adatokat továbbítunk egy
+
+57
+00:03:27.400 --> 00:03:32.690
+elektronikus kijelzőre, és működésbe
+lép egy független védelmi mechanizmus.
+
+58
+00:03:32.985 --> 00:03:36.600
+Egy dolog megakadályozni, hogy
+a szoftver adatokat küldjön.
+
+59
+00:03:36.615 --> 00:03:38.798
+Más dolog pontosan megállapítani,
+
+60
+00:03:38.798 --> 00:03:42.700
+hogy mikor szűnik meg ténylegesen
+az elektromos jelátvitel.
+
+61
+00:03:42.855 --> 00:03:45.460
+De a vizsgálatunk itt nem ér véget.
+
+62
+00:03:45.475 --> 00:03:51.780
+Az információ az elektromos jelátvitel
+megszűnése után is látható maradhat a kijelzőn.
+
+63
+00:03:52.235 --> 00:03:55.440
+Ezért az elektromos aktivitást és a kijelző
+
+64
+00:03:55.440 --> 00:03:58.720
+által kibocsátott fényt is meg kell mérnünk.
+
+65
+00:03:58.915 --> 00:04:02.604
+Pontosan meg kell állapítanunk,
+mikor nem olvashatók már ki
+
+66
+00:04:02.604 --> 00:04:06.230
+a korábbi adatok, és mikor nem
+látszanak többé a kijelzőn.
+
+67
+00:04:06.245 --> 00:04:10.084
+Ezután ellenőriznünk kell, hogy
+a rendszer újraindításakor
+
+68
+00:04:10.084 --> 00:04:13.790
+rövid időre visszatérhet-e az
+imént blokkolt információ.
+
+69
+00:04:13.925 --> 00:04:18.750
+Minden mérést közös időreferenciához
+kell szinkronizálnunk.
+
+70
+00:04:19.045 --> 00:04:24.170
+Nem elég ránézni a kijelzőre, és megállapítani,
+hogy minden elég gyorsan történt.
+
+71
+00:04:24.625 --> 00:04:29.850
+Az emberi szem nem tud a műszaki
+követelményeinknek megfelelő pontossággal mérni.
+
+72
+00:04:29.865 --> 00:04:34.033
+Valódi elektromos jelekre,
+kalibrált optikai mérésekre,
+
+73
+00:04:34.033 --> 00:04:39.490
+pontos időadatokra és rögzített
+kísérleti bizonyítékokra van szükségünk.
+
+74
+00:04:39.685 --> 00:04:43.930
+Azt is meg kell vizsgálnunk, mi
+történik, ha valami félremegy.
+
+75
+00:04:44.265 --> 00:04:47.390
+Mi történik, ha a szoftver nem válaszol?
+
+76
+00:04:47.735 --> 00:04:51.240
+Mi történik, ha az egyik védelmi
+mechanizmus meghibásodik?
+
+77
+00:04:51.645 --> 00:04:53.940
+A többi védelmi mechanizmus
+meg tudja még akadályozni,
+
+78
+00:04:53.940 --> 00:04:55.470
+hogy az információ láthatóvá váljon?
+
+79
+00:04:55.485 --> 00:04:59.734
+A javasolt fizikai megvalósítás
+esetében ezekre a kérdésekre
+
+80
+00:04:59.734 --> 00:05:03.770
+az elméleti elemzés önmagában
+nem adhat végleges választ.
+
+81
+00:05:03.965 --> 00:05:09.236
+A szoftver, a rendszerfelépítés
+és a meglévő technológiák hosszú
+
+82
+00:05:09.236 --> 00:05:14.424
+tanulmányozása után hirtelen
+oszcilloszkópokról, fotodiódákról,
+
+83
+00:05:14.424 --> 00:05:19.530
+elektronikus áramkörökről és
+laborkísérletekről beszélgettünk.
+
+84
+00:05:19.745 --> 00:05:23.590
+A bevásárlólistánk sokkal érdekesebb lett.
+
+85
+00:05:23.725 --> 00:05:28.110
+Az anyagi helyzetünk viszont
+pontosan ugyanolyan maradt.
+
+86
+00:05:28.245 --> 00:05:32.430
+És ekkor három konkrét dolog került szóba:
+
+87
+00:05:32.625 --> 00:05:33.810
+Egy AD3.
+
+88
+00:05:34.065 --> 00:05:35.690
+Egy Raspberry Pi Pico.
+
+89
+00:05:35.845 --> 00:05:37.290
+És optikai vizsgálatok.
+
+90
+00:05:37.485 --> 00:05:42.550
+El tudják képzelni, milyen jól fogadta
+ezt a beszélgetést a vezérigazgatónk.

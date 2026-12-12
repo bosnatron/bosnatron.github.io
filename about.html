@@ -61,6 +61,7 @@
       top: max(10px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right));
     }
   </style>
+  <link rel="stylesheet" href="subtitles/chooser.css">
 </head>
 <body>
   <header><h1>ABOUT US</h1></header>
@@ -69,6 +70,22 @@
       <video controls playsinline preload="metadata" poster="opening-poster.jpg"
              width="1920" height="1080" aria-label="BOSNATRON animated introduction">
         <source src="bosnatron-introduction-complete.mp4" type="video/mp4">
+        <track kind="subtitles" src="subtitles/about/bs-BA.vtt" srclang="bs-BA" label="Bosanski">
+        <track kind="subtitles" src="subtitles/about/de.vtt" srclang="de" label="Deutsch">
+        <track kind="subtitles" src="subtitles/about/ja.vtt" srclang="ja" label="日本語">
+        <track kind="subtitles" src="subtitles/about/fr.vtt" srclang="fr" label="Français">
+        <track kind="subtitles" src="subtitles/about/es.vtt" srclang="es" label="Español">
+        <track kind="subtitles" src="subtitles/about/ar-AE.vtt" srclang="ar-AE" label="العربية (الإمارات)">
+        <track kind="subtitles" src="subtitles/about/fa-IR.vtt" srclang="fa-IR" label="فارسی">
+        <track kind="subtitles" src="subtitles/about/zh-Hans.vtt" srclang="zh-Hans" label="简体中文">
+        <track kind="subtitles" src="subtitles/about/ko.vtt" srclang="ko" label="한국어">
+        <track kind="subtitles" src="subtitles/about/hu.vtt" srclang="hu" label="Magyar">
+        <track kind="subtitles" src="subtitles/about/it.vtt" srclang="it" label="Italiano">
+        <track kind="subtitles" src="subtitles/about/ru.vtt" srclang="ru" label="Русский">
+        <track kind="subtitles" src="subtitles/about/sw-KE.vtt" srclang="sw-KE" label="Kiswahili (Kenya)">
+        <track kind="subtitles" src="subtitles/about/nl.vtt" srclang="nl" label="Nederlands">
+        <track kind="subtitles" src="subtitles/about/af-ZA.vtt" srclang="af-ZA" label="Afrikaans (Suid-Afrika)">
+        <track kind="subtitles" src="subtitles/about/fil-PH.vtt" srclang="fil-PH" label="Filipino (Pilipinas)">
         Your browser cannot play this video.
       </video>
       <div class="player-actions">
@@ -118,5 +135,12 @@
       window.addEventListener('pagehide', stop);
     })();
   </script>
+  <dialog id="subtitle-gate" class="subtitle-gate" aria-labelledby="subtitle-heading" aria-describedby="subtitle-help">
+    <h2 id="subtitle-heading">Choose subtitles</h2>
+    <p id="subtitle-help">Select a language or continue without subtitles.</p>
+    <button type="button" class="subtitle-off" autofocus>No subtitles</button>
+    <div class="subtitle-choices"></div>
+  </dialog>
+  <script defer src="subtitles/chooser.js"></script>
 </body>
 </html>

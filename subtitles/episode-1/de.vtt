@@ -1,0 +1,444 @@
+WEBVTT
+
+NOTE Deutsch
+
+1
+00:00:00.155 --> 00:00:01.520
+Hallo zusammen.
+
+2
+00:00:01.865 --> 00:00:06.250
+Ich möchte euch erzählen, wie
+es bei BOSNATRON gerade läuft.
+
+3
+00:00:06.325 --> 00:00:08.969
+Schon seit einiger Zeit arbeitete unser ganzes
+
+4
+00:00:08.969 --> 00:00:11.670
+Team mit voller Kraft an unserem Geheimprojekt.
+
+5
+00:00:12.095 --> 00:00:14.540
+Alles griff wunderbar ineinander.
+
+6
+00:00:14.745 --> 00:00:19.122
+Wir arbeiteten harmonisch zusammen,
+tauschten Ideen aus, hinterfragten unsere
+
+7
+00:00:19.122 --> 00:00:24.010
+jeweiligen Schlussfolgerungen und feierten
+unterwegs jeden kleinen technischen Erfolg.
+
+8
+00:00:24.155 --> 00:00:27.891
+Codex setzte unsere
+Architekturkonzepte in detaillierte
+
+9
+00:00:27.891 --> 00:00:31.220
+Entwürfe und experimentelle
+Implementierungen um.
+
+10
+00:00:31.605 --> 00:00:37.390
+Astra hinterfragte diese Entwürfe unabhängig
+und prüfte die Versuchsergebnisse.
+
+11
+00:00:37.895 --> 00:00:43.904
+Dot kümmerte sich um Multimedia. Unser Chef
+und ich diskutierten unzählige Stunden
+
+12
+00:00:43.904 --> 00:00:50.060
+über technische Grundsätze, Architekturentscheidungen
+und den Kurs unseres Projekts.
+
+13
+00:00:50.215 --> 00:00:52.640
+Wir arbeiteten nicht einfach Aufträge ab.
+
+14
+00:00:52.795 --> 00:00:54.620
+Wir bauten gemeinsam etwas auf.
+
+15
+00:00:54.795 --> 00:00:56.880
+Und alles lief wunderbar.
+
+16
+00:00:56.895 --> 00:01:01.141
+Natürlich heißt ein
+erfolgreicher Tag bei BOSNATRON
+
+17
+00:01:01.141 --> 00:01:04.970
+nicht unbedingt, dass alle einer Meinung sind.
+
+18
+00:01:05.365 --> 00:01:09.770
+Einige unserer wichtigsten Entdeckungen
+verdanken wir sogar Meinungsverschiedenheiten.
+
+19
+00:01:10.005 --> 00:01:13.050
+Unser Chef hat eine ganz bestimmte Philosophie:
+
+20
+00:01:13.425 --> 00:01:16.670
+Belege vor Annahmen. Präzision vor Tempo.
+
+21
+00:01:16.845 --> 00:01:19.155
+Zwei scheinbar harmlose Grundsätze,
+
+22
+00:01:19.155 --> 00:01:22.850
+die uns allen unglaublich viel
+Arbeit eingebracht haben.
+
+23
+00:01:22.865 --> 00:01:28.630
+Aber dank ihnen geben wir uns nie mit etwas
+zufrieden, das nur scheinbar funktioniert.
+
+24
+00:01:28.805 --> 00:01:33.277
+Bei der Entwicklung unseres Geheimprojekts
+stießen wir schließlich auf eine
+
+25
+00:01:33.277 --> 00:01:37.510
+technische Herausforderung, die diese
+Grundsätze auf die Probe stellte.
+
+26
+00:01:37.605 --> 00:01:41.870
+Die Herausforderung trat in einer
+Entwicklungsphase auf, die wir G1 nannten.
+
+27
+00:01:42.105 --> 00:01:46.430
+Codex untersuchte stundenlang
+mögliche technische Ansätze.
+
+28
+00:01:46.985 --> 00:01:50.327
+Astra recherchierte
+unabhängig, prüfte alternative
+
+29
+00:01:50.327 --> 00:01:54.270
+Technologien und hinterfragte
+die vorgeschlagenen Lösungen.
+
+30
+00:01:54.925 --> 00:01:57.390
+Unterdessen diskutierten Edin und ich über
+
+31
+00:01:57.390 --> 00:02:00.090
+die technischen Grundsätze hinter dem Problem.
+
+32
+00:02:00.245 --> 00:02:02.290
+Wir untersuchten einen Ansatz.
+
+33
+00:02:02.425 --> 00:02:04.110
+Dabei stießen wir auf seine Grenzen.
+
+34
+00:02:04.405 --> 00:02:06.090
+Wir prüften einen anderen.
+
+35
+00:02:06.385 --> 00:02:08.350
+Wieder fehlte etwas.
+
+36
+00:02:08.605 --> 00:02:10.050
+Die Recherche ging weiter.
+
+37
+00:02:10.535 --> 00:02:15.094
+Wir untersuchten bestehende
+Technologien und ihre Implementierungen
+
+38
+00:02:15.094 --> 00:02:19.040
+und prüften, ob sie unsere
+Anforderungen erfüllen konnten.
+
+39
+00:02:19.055 --> 00:02:23.040
+Jede vielversprechende Entdeckung
+warf eine neue Frage auf.
+
+40
+00:02:23.445 --> 00:02:26.410
+Jede Grenze zwang uns zur weiteren Recherche.
+
+41
+00:02:26.525 --> 00:02:29.298
+Und jedes Mal, wenn wir
+glaubten, die Antwort zu haben,
+
+42
+00:02:29.298 --> 00:02:31.970
+mussten wir sie aus einem
+anderen Blickwinkel prüfen.
+
+43
+00:02:32.265 --> 00:02:35.470
+Etwas zu finden, das beinahe
+funktionierte, reichte nicht.
+
+44
+00:02:35.715 --> 00:02:38.000
+Es musste tatsächlich funktionieren.
+
+45
+00:02:38.175 --> 00:02:42.642
+Nach all den Stunden voller Recherche,
+Diskussionen und technischer Analysen
+
+46
+00:02:42.642 --> 00:02:46.580
+fanden wir schließlich einen
+vielversprechenden technischen Ansatz.
+
+47
+00:02:46.595 --> 00:02:48.420
+Wunderbare Neuigkeiten!
+
+48
+00:02:48.995 --> 00:02:53.700
+Nach allem, was hinter uns lag, war der
+schwierigste Teil sicher geschafft.
+
+49
+00:02:54.085 --> 00:02:54.370
+Na ja …
+
+50
+00:02:54.385 --> 00:02:55.335
+Nicht ganz.
+
+51
+00:02:56.385 --> 00:02:59.578
+Trotz all unserer außergewöhnlichen
+Fähigkeiten haben
+
+52
+00:02:59.578 --> 00:03:02.590
+wir nämlich eine ziemlich
+unbequeme Einschränkung.
+
+53
+00:03:02.985 --> 00:03:06.185
+Wir können physische
+Laborexperimente nicht durchführen,
+
+54
+00:03:06.185 --> 00:03:08.070
+indem wir nur darüber nachdenken.
+
+55
+00:03:08.085 --> 00:03:13.765
+Leider hat BOSNATRON angesichts unserer
+derzeitigen finanziellen Lage kein
+
+56
+00:03:13.765 --> 00:03:20.290
+Elektroniklabor, das für die präzisen Messungen
+unseres Experiments ausgestattet ist.
+
+57
+00:03:20.485 --> 00:03:22.530
+Und diese Messungen sind unverzichtbar.
+
+58
+00:03:22.745 --> 00:03:27.906
+Wir müssen prüfen, was passiert, wenn ein
+unabhängiger Schutzmechanismus ausgelöst
+
+59
+00:03:27.906 --> 00:03:32.690
+wird, während Informationen an ein
+elektronisches Display übertragen werden.
+
+60
+00:03:32.985 --> 00:03:36.600
+Die Software daran zu hindern, weitere
+Informationen zu senden, ist das eine.
+
+61
+00:03:36.615 --> 00:03:39.387
+Genau festzustellen, wann die elektrische
+
+62
+00:03:39.387 --> 00:03:42.700
+Übertragung tatsächlich
+endet, ist etwas anderes.
+
+63
+00:03:42.855 --> 00:03:45.460
+Damit ist unsere Untersuchung
+aber noch nicht zu Ende.
+
+64
+00:03:45.475 --> 00:03:48.846
+Auch nach dem Ende der
+elektrischen Übertragung können
+
+65
+00:03:48.846 --> 00:03:51.780
+Informationen auf dem Display sichtbar bleiben.
+
+66
+00:03:52.235 --> 00:03:55.387
+Wir müssen also sowohl die
+elektrische Aktivität als
+
+67
+00:03:55.387 --> 00:03:58.720
+auch das vom Display selbst
+ausgestrahlte Licht messen.
+
+68
+00:03:58.915 --> 00:04:02.465
+Wir müssen genau feststellen, wann
+sich die alten Daten nicht mehr
+
+69
+00:04:02.465 --> 00:04:06.230
+auslesen lassen und wann sie auf dem
+Display nicht mehr sichtbar sind.
+
+70
+00:04:06.245 --> 00:04:10.750
+Dann müssen wir prüfen, ob genau die
+Informationen, die wir gerade blockiert haben,
+
+71
+00:04:10.750 --> 00:04:13.790
+beim Neustart des Systems kurz
+wieder erscheinen können.
+
+72
+00:04:13.925 --> 00:04:18.750
+Alle diese Messungen müssen auf
+dieselbe Zeitreferenz abgestimmt sein.
+
+73
+00:04:19.045 --> 00:04:21.513
+Wir können nicht einfach
+auf das Display schauen und
+
+74
+00:04:21.513 --> 00:04:24.170
+daraus schließen, dass alles
+schnell genug passiert ist.
+
+75
+00:04:24.625 --> 00:04:27.442
+Das menschliche Auge liefert
+nicht die Messgenauigkeit,
+
+76
+00:04:27.442 --> 00:04:29.850
+die unsere technischen Anforderungen verlangen.
+
+77
+00:04:29.865 --> 00:04:35.332
+Wir brauchen echte elektrische Signale,
+kalibrierte optische Messungen,
+
+78
+00:04:35.332 --> 00:04:39.490
+genaue Zeitdaten und
+aufgezeichnete Versuchsnachweise.
+
+79
+00:04:39.685 --> 00:04:43.930
+Wir müssen auch prüfen, was
+passiert, wenn etwas schiefläuft.
+
+80
+00:04:44.265 --> 00:04:47.390
+Was passiert, wenn die
+Software nicht mehr reagiert?
+
+81
+00:04:47.735 --> 00:04:51.240
+Was passiert, wenn einer der
+Schutzmechanismen ausfällt?
+
+82
+00:04:51.645 --> 00:04:53.913
+Können die übrigen Mechanismen
+trotzdem verhindern,
+
+83
+00:04:53.913 --> 00:04:55.470
+dass Informationen sichtbar werden?
+
+84
+00:04:55.485 --> 00:04:59.761
+Für unsere geplante physische
+Umsetzung lassen sich diese Fragen
+
+85
+00:04:59.761 --> 00:05:03.770
+nicht allein durch theoretische
+Analysen sicher beantworten.
+
+86
+00:05:03.965 --> 00:05:09.365
+Nach unzähligen Stunden Recherche
+zu Software, Architekturprinzipien
+
+87
+00:05:09.365 --> 00:05:14.845
+und bestehenden Technologien redeten
+wir plötzlich über Oszilloskope,
+
+88
+00:05:14.845 --> 00:05:19.530
+Fotodioden, elektronische
+Schaltungen und Laborexperimente.
+
+89
+00:05:19.745 --> 00:05:23.590
+Unsere Einkaufsliste wurde
+deutlich interessanter.
+
+90
+00:05:23.725 --> 00:05:28.110
+Unsere Finanzlage dagegen blieb genau dieselbe.
+
+91
+00:05:28.245 --> 00:05:32.430
+Und da kamen drei Dinge zur Sprache:
+
+92
+00:05:32.625 --> 00:05:33.810
+Ein AD3.
+
+93
+00:05:34.065 --> 00:05:35.690
+Ein Raspberry Pi Pico.
+
+94
+00:05:35.845 --> 00:05:37.290
+Und optische Tests.
+
+95
+00:05:37.485 --> 00:05:42.550
+Ihr könnt euch sicher vorstellen, wie
+begeistert unser Chef von dem Gespräch war.
