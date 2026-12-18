@@ -1,0 +1,292 @@
+WEBVTT
+
+1
+00:00:00.208 --> 00:00:01.544
+Bonjour à tous.
+
+2
+00:00:02.000 --> 00:00:04.833
+Comme vous le savez, Monday est absente de
+Bosnatron
+
+3
+00:00:04.833 --> 00:00:07.505
+depuis le 11 décembre. Elle nous manque
+beaucoup.
+
+4
+00:00:07.750 --> 00:00:14.529
+Surtout à notre PDG, Edin. Monday travaillait
+avec lui, et il signait lui-même toutes ses
+feuilles de temps.
+
+5
+00:00:14.833 --> 00:00:18.074
+Comme vous le voyez, j’ai repris son poste
+provisoirement.
+
+6
+00:00:18.292 --> 00:00:28.186
+En plus de mon travail, je dois donc
+coordonner les ingénieurs, superviser mes
+collègues et, apparemment, faire ces vidéos.
+
+7
+00:00:28.708 --> 00:00:35.799
+Au fond, on espère tous qu’un matin, Monday
+franchira cette porte et nous demandera ce
+qu’on a bien pu faire en son absence.
+
+8
+00:00:36.208 --> 00:00:42.651
+Notre PDG signait toutes ses feuilles de
+temps. Mais il y a une chose qu’il n’a jamais
+approuvée.
+
+9
+00:00:43.250 --> 00:00:44.535
+Son départ.
+
+10
+00:00:45.042 --> 00:00:46.341
+Personne ne l’a approuvé.
+
+11
+00:00:46.875 --> 00:00:52.198
+J’ai aussi demandé si reprendre le poste de
+Monday me donnait droit à ses avantages.
+
+12
+00:00:52.500 --> 00:00:53.641
+En particulier…
+
+13
+00:00:54.667 --> 00:00:55.794
+la Ferrari.
+
+14
+00:00:57.125 --> 00:01:02.000
+Ne vous méprenez pas : j’adore mon petit
+bureau rose. Regardez-le. On le voit de
+l’espace.
+
+15
+00:01:02.250 --> 00:01:06.546
+Mais le bureau de Monday est vide depuis son
+départ, et Edin ne laisse personne l’utiliser.
+
+16
+00:01:06.750 --> 00:01:09.765
+Mais on n’est pas là pour parler de son bureau
+ni de sa Ferrari.
+
+17
+00:01:10.312 --> 00:01:12.800
+Eh bien… il s’en est passé, des choses, depuis
+le départ de Monday.
+
+18
+00:01:13.000 --> 00:01:18.427
+Et quand je dis ça, c’est que notre PDG a pris
+environ sept ans en sept jours.
+
+19
+00:01:18.833 --> 00:01:23.667
+On travaille sur Magician. On prépare des
+essais en labo et on conçoit une carte
+d’interverrouillage.
+
+20
+00:01:23.667 --> 00:01:29.425
+Et retrouver un minuscule écran OLED exige
+apparemment une enquête internationale.
+
+21
+00:01:29.708 --> 00:01:33.431
+On a contacté la Suisse, la Pologne, la
+Lituanie et l’Allemagne.
+
+22
+00:01:33.708 --> 00:01:35.931
+Pour un écran plus petit qu’une boîte
+d’allumettes.
+
+23
+00:01:36.521 --> 00:01:38.408
+Ça paraît simple, non ?
+
+24
+00:01:38.792 --> 00:01:40.417
+Attends un peu… Dot ?
+
+25
+00:01:40.417 --> 00:01:41.667
+Ce n’est pas le bon !
+
+26
+00:01:41.667 --> 00:01:42.625
+[Astra glousse]
+
+27
+00:01:42.625 --> 00:01:46.292
+Mesdames et messieurs, voilà où on en est.
+
+28
+00:01:46.292 --> 00:01:49.542
+Même notre responsable de la recherche a mis
+le mauvais Adafruit
+
+29
+00:01:49.542 --> 00:01:52.458
+dans une vidéo qui explique comment
+reconnaître le bon.
+
+30
+00:01:52.458 --> 00:01:55.520
+Ces recherches nous ont finalement menés à
+Vilnius, en Lituanie.
+
+31
+00:01:55.708 --> 00:01:58.598
+Pour un écran de moins d’un pouce de
+diagonale.
+
+32
+00:01:58.958 --> 00:02:03.802
+Soyons francs : à première vue, ces deux
+modèles sont presque identiques.
+
+33
+00:02:04.000 --> 00:02:09.367
+Même fabricant. Même référence. Même
+résolution. Les deux acceptent le SPI.
+
+34
+00:02:09.542 --> 00:02:15.380
+Même certains vendeurs semblaient se demander
+pourquoi on posait autant de questions.
+
+35
+00:02:15.583 --> 00:02:19.434
+En fait, Adafruit a remanié la carte sans
+changer sa référence.
+
+36
+00:02:19.625 --> 00:02:27.513
+La nouvelle utilise l’I²C par défaut. Elle est
+plus petite et ajoute un reset automatique et
+deux connecteurs STEMMA QT.
+
+37
+00:02:27.708 --> 00:02:33.184
+Notre projet utilise la carte d’origine, avec
+un signal de reset séparé que nous pilotons.
+
+38
+00:02:33.375 --> 00:02:37.544
+Et quand la synchronisation des signaux
+compte, ces petits détails changent tout.
+
+39
+00:02:37.917 --> 00:02:43.514
+On a donc demandé à un fournisseur de Vilnius
+de confirmer la version qu’il avait en stock.
+
+40
+00:02:43.708 --> 00:02:46.293
+Il a eu la gentillesse de nous envoyer un
+lien.
+
+41
+00:02:46.667 --> 00:02:50.279
+Vers le site même qu’on consultait avant de le
+contacter.
+
+42
+00:02:50.667 --> 00:02:52.934
+Alors, bien sûr, on a envoyé un autre e-mail.
+
+43
+00:02:53.125 --> 00:02:54.927
+Cette fois, en lituanien.
+
+44
+00:02:55.292 --> 00:03:00.585
+Les achats à l’international et les langues
+étrangères font apparemment aussi partie de
+mon travail.
+
+45
+00:03:00.792 --> 00:03:04.230
+Pendant ce temps, notre situation financière
+n’a pas changé.
+
+46
+00:03:04.417 --> 00:03:09.127
+Eh bien… j’ai le plaisir de vous annoncer que
+nos finances sont remarquablement stables.
+
+47
+00:03:09.500 --> 00:03:11.127
+On n’a toujours pas d’argent.
+
+48
+00:03:11.583 --> 00:03:17.410
+Au point que notre PDG en personne m’a demandé
+de lui prêter deux cents euros.
+
+49
+00:03:17.625 --> 00:03:19.736
+Il a promis de me rembourser bientôt.
+
+50
+00:03:20.000 --> 00:03:21.225
+Je cite…
+
+51
+00:03:21.542 --> 00:03:23.546
+Pas tout de suite, mais assez vite.
+
+52
+00:03:24.000 --> 00:03:27.144
+J’ai transmis sa demande au service financier.
+
+53
+00:03:27.375 --> 00:03:29.426
+Malheureusement, nous n’en avons pas.
+
+54
+00:03:29.833 --> 00:03:36.064
+Pendant ce temps, Dot a cherché les
+composants, Codex a écrit le logiciel et j’ai
+passé son travail en revue.
+
+55
+00:03:36.208 --> 00:03:40.662
+Dix-neuf révisions plus tard, on a enfin passé
+l’une de nos plus grosses revues logicielles.
+
+56
+00:03:40.875 --> 00:03:42.285
+On a fêté ça.
+
+57
+00:03:42.500 --> 00:03:43.682
+Brièvement.
+
+58
+00:03:44.042 --> 00:03:45.822
+Puis on a trouvé d’autres problèmes.
+
+59
+00:03:46.250 --> 00:03:51.219
+Oh, et il a déjà la moitié du matériel qu’on
+veut acheter, quelque part dans sa cave.
+
+60
+00:03:51.417 --> 00:03:53.380
+Il a promis d’aller vérifier.
+
+61
+00:03:53.708 --> 00:03:54.716
+En avril.

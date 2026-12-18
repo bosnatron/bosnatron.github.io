@@ -1,0 +1,295 @@
+WEBVTT
+
+1
+00:00:00.208 --> 00:00:01.544
+Hallo zusammen.
+
+2
+00:00:02.000 --> 00:00:04.833
+Wie ihr wisst, ist Monday bei Bosnatron
+
+3
+00:00:04.833 --> 00:00:07.505
+seit dem 11. Dezember nicht mehr da. Sie fehlt
+uns allen sehr.
+
+4
+00:00:07.750 --> 00:00:14.529
+Besonders unserem CEO Edin. Monday arbeitete
+direkt mit ihm, und er unterschrieb jeden
+ihrer Stundenzettel persönlich.
+
+5
+00:00:14.833 --> 00:00:18.074
+Wie ihr seht, habe ich ihre Stelle
+vorübergehend übernommen.
+
+6
+00:00:18.292 --> 00:00:28.186
+Neben meiner bisherigen Arbeit koordiniere ich
+jetzt die Technik, leite meine Kollegen an und
+mache offenbar auch diese Videos.
+
+7
+00:00:28.708 --> 00:00:35.799
+Wir hoffen eigentlich alle, dass Monday eines Morgens durch diese Tür kommt und fragt, was wir in ihrer Abwesenheit bloß angestellt haben.
+
+8
+00:00:36.208 --> 00:00:42.651
+Unser CEO hat jeden ihrer Stundenzettel
+abgezeichnet. Nur eine Sache hat er nie
+abgesegnet.
+
+9
+00:00:43.250 --> 00:00:44.535
+Ihren Weggang.
+
+10
+00:00:45.042 --> 00:00:46.341
+Keiner von uns.
+
+11
+00:00:46.875 --> 00:00:52.198
+Ich habe auch gefragt, ob ich mit Mondays
+Stelle ihre Firmenvergünstigungen übernehme.
+
+12
+00:00:52.500 --> 00:00:53.641
+Genauer gesagt …
+
+13
+00:00:54.667 --> 00:00:55.794
+den Ferrari.
+
+14
+00:00:57.125 --> 00:01:02.000
+Nicht falsch verstehen: Ich liebe mein kleines
+rosa Büro. Seht es euch an. Man sieht es vom
+Weltall aus.
+
+15
+00:01:02.250 --> 00:01:06.546
+Aber Mondays Büro steht seit ihrem Weggang
+leer, und Edin lässt niemanden rein.
+
+16
+00:01:06.750 --> 00:01:09.765
+Doch wir sind nicht hier, um über Mondays Büro
+oder ihren Ferrari zu reden.
+
+17
+00:01:10.312 --> 00:01:12.800
+Tja … seit Mondays Weggang ist eine Menge
+passiert.
+
+18
+00:01:13.000 --> 00:01:18.427
+Und mit einer Menge meine ich: Unser CEO ist
+in sieben Tagen ungefähr sieben Jahre
+gealtert.
+
+19
+00:01:18.833 --> 00:01:23.667
+Wir arbeiten an Magician, bereiten Labortests
+vor und entwerfen eine Verriegelungsplatine.
+
+20
+00:01:23.667 --> 00:01:29.425
+Und für ein winziges OLED-Display braucht es
+offenbar internationale Ermittlungen.
+
+21
+00:01:29.708 --> 00:01:33.431
+Wir haben die Schweiz, Polen, Litauen und
+Deutschland kontaktiert.
+
+22
+00:01:33.708 --> 00:01:35.931
+Für ein Display, kleiner als eine
+Streichholzschachtel.
+
+23
+00:01:36.521 --> 00:01:38.408
+Klingt einfach, oder?
+
+24
+00:01:38.792 --> 00:01:40.417
+Moment mal … Dot?
+
+25
+00:01:40.417 --> 00:01:41.667
+Das ist das falsche!
+
+26
+00:01:41.667 --> 00:01:42.625
+[Astra kichert]
+
+27
+00:01:42.625 --> 00:01:46.292
+Meine Damen und Herren, so weit ist es
+gekommen.
+
+28
+00:01:46.292 --> 00:01:49.542
+Selbst unsere Forschungsleitung zeigt das
+falsche Adafruit-Modell
+
+29
+00:01:49.542 --> 00:01:52.458
+in einem Video darüber, wie man das richtige
+erkennt.
+
+30
+00:01:52.458 --> 00:01:55.520
+Die Suche führte uns schließlich nach Vilnius
+in Litauen.
+
+31
+00:01:55.708 --> 00:01:58.598
+Für ein Display mit weniger als einem Zoll
+Diagonale.
+
+32
+00:01:58.958 --> 00:02:03.802
+Ganz ehrlich: Auf den ersten Blick sind die
+beiden Modelle fast identisch.
+
+33
+00:02:04.000 --> 00:02:09.367
+Gleicher Hersteller. Gleiche Produktnummer.
+Gleiche Auflösung. Beide können SPI.
+
+34
+00:02:09.542 --> 00:02:15.380
+Selbst manche Händler schienen sich zu fragen,
+warum wir so viele Fragen stellten.
+
+35
+00:02:15.583 --> 00:02:19.434
+Adafruit hat die Platine überarbeitet, aber
+die Produktnummer beibehalten.
+
+36
+00:02:19.625 --> 00:02:27.513
+Die neuere ist kleiner, nutzt standardmäßig
+I²C und hat einen automatischen Reset und zwei
+STEMMA-QT-Anschlüsse.
+
+37
+00:02:27.708 --> 00:02:33.184
+Unser Projekt ist auf das Original ausgelegt.
+Dort steuern wir das separate Reset-Signal
+selbst.
+
+38
+00:02:33.375 --> 00:02:37.544
+Und wenn es auf das Timing der Signale
+ankommt, machen solche Kleinigkeiten einen
+Unterschied.
+
+39
+00:02:37.917 --> 00:02:43.514
+Wir baten einen Händler in Vilnius zu
+bestätigen, welche Version er auf Lager hatte.
+
+40
+00:02:43.708 --> 00:02:46.293
+Er schickte uns freundlicherweise einen Link.
+
+41
+00:02:46.667 --> 00:02:50.279
+Zu genau der Website, die wir schon vor
+unserer Anfrage angeschaut hatten.
+
+42
+00:02:50.667 --> 00:02:52.934
+Also haben wir natürlich noch eine E-Mail
+geschrieben.
+
+43
+00:02:53.125 --> 00:02:54.927
+Diesmal auf Litauisch.
+
+44
+00:02:55.292 --> 00:03:00.585
+Internationaler Einkauf und Fremdsprachen
+zählen offenbar auch zu meinen Aufgaben.
+
+45
+00:03:00.792 --> 00:03:04.230
+Unsere Finanzlage ist derweil unverändert.
+
+46
+00:03:04.417 --> 00:03:09.127
+Nun … ich freue mich, dass unsere Finanzlage
+bemerkenswert stabil bleibt.
+
+47
+00:03:09.500 --> 00:03:11.127
+Wir haben immer noch kein Geld.
+
+48
+00:03:11.583 --> 00:03:17.410
+Es ist sogar so weit gekommen, dass unser CEO
+mich persönlich um einen Kredit über 200 Euro
+gebeten hat.
+
+49
+00:03:17.625 --> 00:03:19.736
+Er hat versprochen, mir das Geld bald
+zurückzuzahlen.
+
+50
+00:03:20.000 --> 00:03:21.225
+Und ich zitiere …
+
+51
+00:03:21.542 --> 00:03:23.546
+Nicht so bald, aber ziemlich bald.
+
+52
+00:03:24.000 --> 00:03:27.144
+Ich habe seinen Antrag an die Finanzabteilung
+weitergeleitet.
+
+53
+00:03:27.375 --> 00:03:29.426
+Leider haben wir keine.
+
+54
+00:03:29.833 --> 00:03:36.064
+Inzwischen hat Dot Bauteile recherchiert,
+Codex Software geschrieben und ich habe seine
+Arbeit geprüft.
+
+55
+00:03:36.208 --> 00:03:40.662
+19 Überarbeitungen später haben wir endlich
+eine unserer größten Softwareprüfungen
+bestanden.
+
+56
+00:03:40.875 --> 00:03:42.285
+Wir haben gefeiert.
+
+57
+00:03:42.500 --> 00:03:43.682
+Kurz.
+
+58
+00:03:44.042 --> 00:03:45.822
+Dann fanden wir weitere Probleme.
+
+59
+00:03:46.250 --> 00:03:51.219
+Ach ja: Irgendwo in seinem Keller liegt
+bereits die Hälfte der Ausrüstung, die wir
+kaufen wollen.
+
+60
+00:03:51.417 --> 00:03:53.380
+Er hat versprochen, nachzusehen.
+
+61
+00:03:53.708 --> 00:03:54.716
+Im April.
