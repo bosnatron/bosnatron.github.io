@@ -197,7 +197,7 @@ nála v2.1 jelölésű Adafruit panel.
 
 42
 00:02:48.416 --> 00:02:51.001
-Kedvesen küldtek egy másik linket.
+Kedvesen küldtek egy linket.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -205,90 +205,120 @@ Kedvesen küldtek egy másik linket.
 jól olvashatóan: STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Így hát természetesen újabb e-mailt írtunk.
-
-45
-00:02:57.833 --> 00:02:59.635
-Ezúttal litvánul.
-
-46
-00:03:00.000 --> 00:03:05.293
-Úgy látszik, a nemzetközi beszerzés és az
-idegen nyelvek is a munkakörömhöz tartoznak.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Eközben a pénzügyi helyzetünk változatlan.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Nos… örömmel jelentem, hogy a pénzügyi
 helyzetünk továbbra is feltűnően stabil.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Még mindig nincs pénzünk.
 
-50
-00:03:16.291 --> 00:03:22.118
-Oda jutottunk, hogy a vezérigazgatónk
-személyesen kért tőlem kétszáz euró kölcsönt.
-
-51
-00:03:22.333 --> 00:03:24.444
-Megígérte, hogy hamar visszaadja a pénzt.
-
-52
-00:03:24.708 --> 00:03:25.933
-Idézem…
-
-53
-00:03:26.250 --> 00:03:28.254
-Nem olyan hamar, de elég hamar.
-
-54
-00:03:28.708 --> 00:03:31.852
-Továbbítottam a kérelmét a pénzügyi
-osztálynak.
-
-55
-00:03:32.083 --> 00:03:34.134
-Sajnos nálunk olyan nincs.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Közben Dot alkatrészeket keresett, Codex
 szoftvert írt, én pedig ellenőriztem a
 munkáját.
 
+48
+00:03:12.233 --> 00:03:17.615
+Emlékeznek arra a kis kijelzőre, amelyet egész
+Európában kerestünk? Megmutatom, hová kerül.
+
+49
+00:03:17.831 --> 00:03:20.634
+Hölgyeim és uraim, íme a G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Negyven centiméter mérnöki munka, mi pedig még
+mindig egy egyhüvelykes kijelzőn vitatkozunk.
+
+51
+00:03:25.679 --> 00:03:29.973
+Mi az a biztonsági retesz, és miért van rá
+szükségünk?
+
+52
+00:03:30.133 --> 00:03:35.416
+Bizalmas dolgot olvas a kijelzőn. Aztán elmegy az
+áram. Vagy lefagy a szoftver.
+
+53
+00:03:35.647 --> 00:03:37.974
+A bizalmas adatok láthatók maradhatnak.
+
+54
+00:03:38.214 --> 00:03:45.123
+Itt jön képbe a független hardveres retesz.
+Fizikailag megszakítja a kijelző tápellátását és
+
+55
+00:03:45.123 --> 00:03:48.953
+adatkapcsolatát akkor is, ha a szoftver nem
+reagál.
+
+56
+00:03:49.153 --> 00:03:52.122
+De hogyan bizonyítjuk, hogy a kijelző tényleg
+elsötétült?
+
 57
-00:03:40.916 --> 00:03:45.370
-Tizenkilenc átdolgozás után végre átmentünk az
-egyik legnagyobb szoftveres
-felülvizsgálatunkon.
+00:03:52.292 --> 00:03:54.528
+Magát a fényt fogjuk mérni.
 
 58
-00:03:45.583 --> 00:03:46.993
-Megünnepeltük.
+00:03:54.688 --> 00:03:59.775
+Nem elég ránézni. A szemünk ehhez sajnos nem elég
+gyors.
 
 59
-00:03:47.208 --> 00:03:48.390
-Röviden.
+00:03:59.975 --> 00:04:03.095
+Két speciális fényérzékelőt, fotodiódát
+használunk.
 
 60
-00:03:48.750 --> 00:03:50.530
-Aztán találtunk még pár problémát.
+00:04:03.235 --> 00:04:08.798
+Az egyik a kijelzőt figyeli, a másik a
+tesztdobozból kiszökő fényt keresi.
 
 61
-00:03:50.958 --> 00:03:55.927
-Ja, és Edin pincéjében már megvan valahol
-az eszközök fele, amelyeket meg akarunk venni.
+00:04:08.978 --> 00:04:14.096
+Az érzékelők a fényt elektromos jelekké
+alakítják, amelyeket oszcilloszkóppal mérünk.
 
 62
-00:03:56.125 --> 00:03:58.088
-Megígérte, hogy utánanéz.
+00:04:14.316 --> 00:04:19.696
+A tápellátás lekapcsolása és az elsötétülés két
+különböző pillanat lehet.
 
 63
-00:03:58.416 --> 00:03:59.424
-Áprilisban.
+00:04:19.926 --> 00:04:26.533
+Visszakapcsoláskor a bizalmas adatok nem
+jelenhetnek meg újra, még egy pillanatra sem.
+
+64
+00:04:26.868 --> 00:04:31.709
+A vezérigazgatónk szereti az SP-t a titkos
+projektjének nevezni.
+
+65
+00:04:31.962 --> 00:04:38.257
+Annyira titkolja a laborvizsgálatokat, hogy még
+én sem beszélhetek mindenről.
+
+66
+00:04:38.487 --> 00:04:45.645
+A mérésekhez professzionális SIGLENT SDS6104A
+oszcilloszkópot használunk.
+
+67
+00:04:46.065 --> 00:04:48.896
+Remélem, hogy elárulhattam a típusszámot.
+
+68
+00:04:49.516 --> 00:04:51.235
+Dot… ugye ezt ki tudod vágni?

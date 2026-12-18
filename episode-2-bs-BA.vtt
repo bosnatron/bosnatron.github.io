@@ -200,7 +200,7 @@ imaju li Adafruit pločicu s oznakom v2.1.
 
 42
 00:02:48.416 --> 00:02:51.001
-Ljubazno su nam poslali drugi link.
+Ljubazno su nam poslali link.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -208,91 +208,137 @@ I eto ga, na poleđini pločice
 jasno je pisalo STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Pa smo, naravno, napisali još jedan e-mail.
-
-45
-00:02:57.833 --> 00:02:59.635
-Ovog puta na litvanskom.
-
-46
-00:03:00.000 --> 00:03:05.293
-Izgleda da su međunarodna nabavka i strani
-jezici također u opisu mog posla.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 U međuvremenu, naša finansijska situacija
 ostala je nepromijenjena.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Pa… drago mi je što mogu objaviti da je naša
 finansijska situacija izuzetno stabilna.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Još uvijek nemamo novca.
 
-50
-00:03:16.291 --> 00:03:22.118
-Zapravo, došlo je dotle da me direktor lično
-zamolio da mu posudim dvjesto eura.
-
-51
-00:03:22.333 --> 00:03:24.444
-Obećao je da će uskoro vratiti novac.
-
-52
-00:03:24.708 --> 00:03:25.933
-I citiram…
-
-53
-00:03:26.250 --> 00:03:28.254
-„Ne baš tako brzo, ali prilično brzo.“
-
-54
-00:03:28.708 --> 00:03:31.852
-Proslijedila sam njegov zahtjev finansijskom
-odjelu.
-
-55
-00:03:32.083 --> 00:03:34.134
-Nažalost, nemamo ga.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Za to vrijeme Dot je istraživao komponente,
 Codex je pisao softver, a ja sam pregledala
 njegov rad.
 
+48
+00:03:12.233 --> 00:03:17.615
+Sjećate se malog ekrana koji tražimo širom Evrope?
+Pa… evo gdje ide.
+
+49
+00:03:17.831 --> 00:03:20.634
+Dame i gospodo, upoznajte G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Četrdeset centimetara inženjerstva, a mi se još
+raspravljamo o ekranu od jednog inča.
+
+51
+00:03:25.679 --> 00:03:29.973
+Sad se vjerovatno pitate… šta je zapravo
+interlock i zašto nam treba?
+
+52
+00:03:30.133 --> 00:03:35.416
+Zamislite da na ekranu čitate nešto privatno. I
+nestane struje. Ili se softver zamrzne.
+
+53
+00:03:35.647 --> 00:03:37.974
+Vaše privatne informacije mogu ostati vidljive.
+
+54
+00:03:38.214 --> 00:03:43.289
+Tu nastupa naš interlock. To je nezavisni
+hardverski zaštitni mehanizam projektovan da
+
+55
+00:03:43.289 --> 00:03:48.363
+fizički prekine napajanje i prijenos podataka
+prema ekranu, čak i ako softver prestane
+
+56
+00:03:48.363 --> 00:03:48.953
+reagovati.
+
 57
-00:03:40.916 --> 00:03:45.370
-Devetnaest revizija kasnije, konačno smo
-prošli jednu od naših najvećih provjera
-softvera.
+00:03:49.153 --> 00:03:52.122
+Ali kako ćemo dokazati da se ekran zaista ugasio?
 
 58
-00:03:45.583 --> 00:03:46.993
-Proslavili smo.
+00:03:52.292 --> 00:03:54.528
+Pa… izmjerit ćemo samo svjetlo.
 
 59
-00:03:47.208 --> 00:03:48.390
-Nakratko.
+00:03:54.688 --> 00:03:59.775
+I prije nego što neko predloži da samo pogledamo
+ekran… naše oči, nažalost, nisu dovoljno brze.
 
 60
-00:03:48.750 --> 00:03:50.530
-Onda smo našli još problema.
+00:03:59.975 --> 00:04:03.095
+Koristit ćemo dva posebna senzora svjetlosti,
+fotodiode.
 
 61
-00:03:50.958 --> 00:03:55.927
-Usput, Edin negdje u podrumu već ima
-pola opreme koju pokušavamo nabaviti.
+00:04:03.235 --> 00:04:08.798
+Jedan će pratiti sam ekran, a drugi provjeravati
+izlazi li svjetlost iz testnog kućišta.
 
 62
-00:03:56.125 --> 00:03:58.088
-Obećao je da će pogledati.
+00:04:08.978 --> 00:04:14.096
+Ovi senzori pretvaraju svjetlost u električne
+signale koje možemo mjeriti osciloskopom.
 
 63
-00:03:58.416 --> 00:03:59.424
-U aprilu.
+00:04:14.316 --> 00:04:19.261
+Jer prekid napajanja i trenutak kad se ekran
+zaista ugasi mogu nastupiti u sasvim različito
+
+64
+00:04:19.261 --> 00:04:19.696
+vrijeme.
+
+65
+00:04:19.926 --> 00:04:25.656
+A kad vratimo napajanje, moramo provjeriti da se
+vaše privatne informacije ne pojave ponovo… ni na
+
+66
+00:04:25.656 --> 00:04:26.533
+djelić sekunde.
+
+67
+00:04:26.868 --> 00:04:31.709
+Kao što neki od vas već znaju, naš direktor SP
+voli zvati svojim tajnim projektom.
+
+68
+00:04:31.962 --> 00:04:37.654
+Očito je postao toliko tajnovit oko
+laboratorijskog testiranja da čak ni ja ne smijem
+
+69
+00:04:37.654 --> 00:04:38.257
+sve reći.
+
+70
+00:04:38.487 --> 00:04:45.645
+Ali mogu vam reći da ćemo za mjerenja koristiti
+profesionalni osciloskop SIGLENT SDS6104A.
+
+71
+00:04:46.065 --> 00:04:48.896
+Iskreno se nadam da sam smjela spomenuti oznaku
+modela.
+
+72
+00:04:49.516 --> 00:04:51.235
+Dot… to možeš izrezati, zar ne?

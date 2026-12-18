@@ -203,7 +203,7 @@ die Adafruit-Platine mit der Kennung v2.1 hat.
 42
 00:02:48.416 --> 00:02:51.001
 Sie schickten uns freundlicherweise
-einen anderen Link.
+einen Link.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -211,93 +211,131 @@ Und da stand es, direkt auf der
 Rückseite der Platine: STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Also haben wir natürlich noch eine E-Mail
-geschrieben.
-
-45
-00:02:57.833 --> 00:02:59.635
-Diesmal auf Litauisch.
-
-46
-00:03:00.000 --> 00:03:05.293
-Internationaler Einkauf und Fremdsprachen
-zählen offenbar auch zu meinen Aufgaben.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Unsere Finanzlage ist derweil unverändert.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Nun … ich freue mich, dass unsere Finanzlage
 bemerkenswert stabil bleibt.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Wir haben immer noch kein Geld.
 
-50
-00:03:16.291 --> 00:03:22.118
-Es ist sogar so weit gekommen, dass unser CEO
-mich persönlich um einen Kredit über 200 Euro
-gebeten hat.
-
-51
-00:03:22.333 --> 00:03:24.444
-Er hat versprochen, mir das Geld bald
-zurückzuzahlen.
-
-52
-00:03:24.708 --> 00:03:25.933
-Und ich zitiere …
-
-53
-00:03:26.250 --> 00:03:28.254
-Nicht so bald, aber ziemlich bald.
-
-54
-00:03:28.708 --> 00:03:31.852
-Ich habe seinen Antrag an die Finanzabteilung
-weitergeleitet.
-
-55
-00:03:32.083 --> 00:03:34.134
-Leider haben wir keine.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Inzwischen hat Dot Bauteile recherchiert,
 Codex Software geschrieben und ich habe seine
 Arbeit geprüft.
 
+48
+00:03:12.233 --> 00:03:17.615
+Erinnern Sie sich an das kleine Display, das wir in
+ganz Europa gesucht haben? Ich zeige Ihnen, wo es
+hinkommt.
+
+49
+00:03:17.831 --> 00:03:20.634
+Meine Damen und Herren: das G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Vierzig Zentimeter Technik, und wir diskutieren noch
+über ein Ein-Zoll-Display.
+
+51
+00:03:25.679 --> 00:03:29.973
+Was genau ist ein Interlock, und warum brauchen
+wir ihn?
+
+52
+00:03:30.133 --> 00:03:35.203
+Sie lesen etwas Privates auf dem Bildschirm. Dann
+fällt der Strom aus. Oder die Software friert
+
+53
+00:03:35.203 --> 00:03:35.416
+ein.
+
+54
+00:03:35.647 --> 00:03:37.974
+Ihre privaten Informationen könnten sichtbar
+bleiben.
+
+55
+00:03:38.214 --> 00:03:44.302
+Hier greift unser Interlock: eine unabhängige
+Hardware-Sicherung, die Strom und Daten zum
+
+56
+00:03:44.302 --> 00:03:48.953
+Display physisch trennt, auch wenn die Software
+nicht mehr reagiert.
+
 57
-00:03:40.916 --> 00:03:45.370
-19 Überarbeitungen später haben wir endlich
-eine unserer größten Softwareprüfungen
-bestanden.
+00:03:49.153 --> 00:03:52.122
+Aber wie beweisen wir, dass der Bildschirm
+wirklich dunkel ist?
 
 58
-00:03:45.583 --> 00:03:46.993
-Wir haben gefeiert.
+00:03:52.292 --> 00:03:54.528
+Wir messen das Licht selbst.
 
 59
-00:03:47.208 --> 00:03:48.390
-Kurz.
+00:03:54.688 --> 00:03:59.775
+Einfach hinsehen? Dafür sind unsere Augen leider
+nicht schnell genug.
 
 60
-00:03:48.750 --> 00:03:50.530
-Dann fanden wir weitere Probleme.
+00:03:59.975 --> 00:04:03.095
+Wir verwenden zwei Lichtsensoren, sogenannte
+Fotodioden.
 
 61
-00:03:50.958 --> 00:03:55.927
-Ach, und irgendwo in seinem Keller hat Edin
-schon die Hälfte der Geräte, die wir kaufen wollen.
+00:04:03.235 --> 00:04:08.798
+Eine beobachtet den Bildschirm, die andere prüft,
+ob Licht aus dem Testgehäuse austritt.
 
 62
-00:03:56.125 --> 00:03:58.088
-Er hat versprochen, nachzusehen.
+00:04:08.978 --> 00:04:14.096
+Die Sensoren wandeln Licht in elektrische Signale
+um, die wir mit einem Oszilloskop messen.
 
 63
-00:03:58.416 --> 00:03:59.424
-Im April.
+00:04:14.316 --> 00:04:19.696
+Strom abschalten und wirklich dunkel werden
+können zwei verschiedene Momente sein.
+
+64
+00:04:19.926 --> 00:04:25.065
+Wenn der Strom zurückkommt, dürfen Ihre privaten
+Informationen nicht wieder erscheinen, auch nicht
+
+65
+00:04:25.065 --> 00:04:26.533
+für einen Sekundenbruchteil.
+
+66
+00:04:26.868 --> 00:04:31.709
+Unser Geschäftsführer nennt SP gern sein
+Geheimprojekt.
+
+67
+00:04:31.962 --> 00:04:38.257
+Unsere Labortests sind offenbar so geheim, dass
+selbst ich nicht alles erzählen darf.
+
+68
+00:04:38.487 --> 00:04:45.645
+Für unsere Messungen verwenden wir ein
+professionelles SIGLENT SDS6104A-Oszilloskop.
+
+69
+00:04:46.065 --> 00:04:48.896
+Ich hoffe wirklich, dass ich die Modellnummer
+nennen durfte.
+
+70
+00:04:49.516 --> 00:04:51.235
+Dot … das kannst du doch rausschneiden, oder?

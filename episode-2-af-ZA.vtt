@@ -201,7 +201,7 @@ die Adafruit-bordjie met die v2.1-merk het.
 
 42
 00:02:48.416 --> 00:02:51.001
-Hulle het vriendelik ’n ander skakel gestuur.
+Hulle het vriendelik ’n skakel gestuur.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -209,91 +209,137 @@ En daar staan dit, reg agterop
 die bordjie: STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Ons het dus natuurlik nóg ’n e-pos gestuur.
-
-45
-00:02:57.833 --> 00:02:59.635
-Dié keer in Litaus.
-
-46
-00:03:00.000 --> 00:03:05.293
-Blykbaar is internasionale aankope en vreemde
-tale nou ook deel van my posbeskrywing.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Intussen het ons geldsake glad nie verander
 nie.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Wel… ek kondig met graagte aan dat ons
 finansiële posisie merkwaardig stabiel bly.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Ons het steeds geen geld nie.
 
-50
-00:03:16.291 --> 00:03:22.118
-Trouens, dinge het so ver gevorder dat ons
-uitvoerende hoof my persoonlik gevra het om
-hom tweehonderd euro te leen.
-
-51
-00:03:22.333 --> 00:03:24.444
-Hy het belowe hy betaal my binnekort terug.
-
-52
-00:03:24.708 --> 00:03:25.933
-En ek haal aan…
-
-53
-00:03:26.250 --> 00:03:28.254
-“Nie só gou nie, maar redelik gou.”
-
-54
-00:03:28.708 --> 00:03:31.852
-Ek het sy aansoek by die finansiële afdeling
-ingedien.
-
-55
-00:03:32.083 --> 00:03:34.134
-Ongelukkig het ons nie so ’n afdeling nie.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Intussen soek Dot na komponente, skryf Codex
 sagteware en gaan ek sy werk na.
 
+48
+00:03:12.233 --> 00:03:17.615
+Onthou julle die klein skermpie waarna ons oral in
+Europa gesoek het? Laat ek wys waar dit hoort.
+
+49
+00:03:17.831 --> 00:03:20.634
+Dames en here, ontmoet die G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Veertig sentimeter se ingenieurswerk, en ons stry
+nog oor ’n skermpie van een duim.
+
+51
+00:03:25.679 --> 00:03:29.973
+Nou wonder julle seker… wat presies is ’n
+interlock, en hoekom het ons een nodig?
+
+52
+00:03:30.133 --> 00:03:35.099
+Stel jou voor jy lees iets privaat op jou skerm.
+En skielik gaan die krag af. Of die sagteware
+
+53
+00:03:35.099 --> 00:03:35.416
+vries.
+
+54
+00:03:35.647 --> 00:03:37.974
+Jou privaat inligting kan sigbaar bly.
+
+55
+00:03:38.214 --> 00:03:43.872
+Dis waar ons interlock inkom. Dis ’n onafhanklike
+hardewarebeveiliging wat ontwerp is om die krag-
+
+56
+00:03:43.872 --> 00:03:48.953
+én dataverbinding na die skerm fisies te
+verbreek, selfs as die sagteware ophou reageer.
+
 57
-00:03:40.916 --> 00:03:45.370
-Ná negentien hersienings het ons uiteindelik
-een van ons grootste sagtewarebeoordelings
-geslaag.
+00:03:49.153 --> 00:03:52.122
+Maar hoe bewys ons dat die skerm werklik donker
+geword het?
 
 58
-00:03:45.583 --> 00:03:46.993
-Ons het dit gevier.
+00:03:52.292 --> 00:03:54.528
+Wel… ons gaan die lig self meet.
 
 59
-00:03:47.208 --> 00:03:48.390
-Vir ’n oomblik.
+00:03:54.688 --> 00:03:59.775
+En voor iemand voorstel dat ons net na die skerm
+kyk… ongelukkig is ons oë nie vinnig genoeg nie.
 
 60
-00:03:48.750 --> 00:03:50.530
-Toe kry ons nog probleme.
+00:03:59.975 --> 00:04:03.095
+Ons gaan twee spesiale ligsensors gebruik wat
+fotodiodes genoem word.
 
 61
-00:03:50.958 --> 00:03:55.927
-O, en iewers in sy kelder het Edin reeds
-die helfte van die toerusting wat ons wil koop.
+00:04:03.235 --> 00:04:08.798
+Een hou die skerm self dop; die ander kyk of
+enige lig uit ons toetsomhulsel ontsnap.
 
 62
-00:03:56.125 --> 00:03:58.088
-Hy het belowe om te gaan kyk.
+00:04:08.978 --> 00:04:14.096
+Dié sensors skakel lig om in elektriese seine wat
+ons met ’n ossilloskoop kan meet.
 
 63
-00:03:58.416 --> 00:03:59.424
-In April.
+00:04:14.316 --> 00:04:18.854
+Want die oomblik wanneer die krag afgeskakel word
+en die oomblik wanneer die skerm werklik donker
+
+64
+00:04:18.854 --> 00:04:19.696
+word, kan verskil.
+
+65
+00:04:19.926 --> 00:04:24.301
+En wanneer ons die krag weer aanskakel, moet ons
+seker maak jou privaat inligting verskyn nie weer
+
+66
+00:04:24.301 --> 00:04:26.533
+nie… nie eens vir ’n breukdeel van ’n sekonde
+nie.
+
+67
+00:04:26.868 --> 00:04:31.709
+Soos party van julle dalk weet, noem ons
+uitvoerende hoof SP graag sy geheime projek.
+
+68
+00:04:31.962 --> 00:04:38.257
+En blykbaar hou hy ons laboratoriumtoetse nou so
+geheim dat selfs ek net sekere dinge mag vertel.
+
+69
+00:04:38.487 --> 00:04:44.758
+Wat ek wel kan sê, is dat ons ’n professionele
+SIGLENT SDS6104A-ossilloskoop vir ons metings
+
+70
+00:04:44.758 --> 00:04:45.645
+gaan gebruik.
+
+71
+00:04:46.065 --> 00:04:48.896
+Ek hoop van harte ek mag die modelnommer noem.
+
+72
+00:04:49.516 --> 00:04:51.235
+Dot… jy kan daardie stukkie uitsny, nè?

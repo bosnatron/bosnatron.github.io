@@ -204,7 +204,7 @@ ana bodi ya Adafruit yenye alama ya v2.1.
 
 42
 00:02:48.416 --> 00:02:51.001
-Walitutumia kiungo kingine kwa ukarimu.
+Walitutumia kiungo kwa ukarimu.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -212,92 +212,143 @@ Na kumbe nyuma ya bodi
 kuliandikwa wazi: STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Basi, kama ilivyotarajiwa, tukatuma barua pepe
-nyingine.
-
-45
-00:02:57.833 --> 00:02:59.635
-Safari hii kwa Kilithuania.
-
-46
-00:03:00.000 --> 00:03:05.293
-Inaonekana ununuzi nje ya nchi na lugha za
-kigeni sasa ni sehemu ya majukumu yangu pia.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Wakati huohuo, hali yetu ya kifedha
 haijabadilika.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Naam… ninafurahi kutangaza kwamba hali yetu ya
 kifedha ni thabiti ajabu.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Bado hatuna pesa.
 
-50
-00:03:16.291 --> 00:03:22.118
-Kwa kweli, mambo yamefikia hatua ambapo
-mkurugenzi wetu mwenyewe ameniomba nimkopeshe
-euro mia mbili.
-
-51
-00:03:22.333 --> 00:03:24.444
-Aliahidi kunirudishia pesa hivi karibuni.
-
-52
-00:03:24.708 --> 00:03:25.933
-Na hapa nanukuu…
-
-53
-00:03:26.250 --> 00:03:28.254
-“Si karibuni sana, lakini karibuni tu.”
-
-54
-00:03:28.708 --> 00:03:31.852
-Nimewasilisha ombi lake kwa idara ya fedha.
-
-55
-00:03:32.083 --> 00:03:34.134
-Kwa bahati mbaya, hatuna idara kama hiyo.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Wakati huohuo, Dot amekuwa akitafiti vipuri,
 Codex akiandika programu, nami nikikagua kazi
 yake.
 
+48
+00:03:12.233 --> 00:03:17.615
+Mnakumbuka kile kisikrini tulichotafuta kote Ulaya?
+Ngoja niwaonyeshe kinapowekwa.
+
+49
+00:03:17.831 --> 00:03:20.634
+Mabibi na mabwana, hii ndiyo G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Sentimita arobaini za uhandisi, na bado tunabishana
+kuhusu skrini ya inchi moja.
+
+51
+00:03:25.679 --> 00:03:29.973
+Huenda mnajiuliza… interlock ni nini hasa, na kwa
+nini tunaihitaji?
+
+52
+00:03:30.133 --> 00:03:34.926
+Fikiria unasoma jambo la faragha kwenye skrini
+yako. Halafu umeme unakatika. Au programu
+
+53
+00:03:34.926 --> 00:03:35.416
+inakwama.
+
+54
+00:03:35.647 --> 00:03:37.974
+Taarifa zako za faragha zinaweza kubaki
+zikionekana.
+
+55
+00:03:38.214 --> 00:03:43.866
+Hapo ndipo interlock yetu inahitajika. Ni kifaa
+huru cha usalama kilichoundwa kutenganisha
+
+56
+00:03:43.866 --> 00:03:48.953
+kimwili njia za umeme na data kutoka kwenye
+skrini, hata programu ikiacha kujibu.
+
 57
-00:03:40.916 --> 00:03:45.370
-Baada ya marekebisho kumi na tisa, hatimaye
-tulifaulu mojawapo ya ukaguzi wetu mkubwa
-zaidi wa programu.
+00:03:49.153 --> 00:03:52.122
+Lakini tutathibitishaje kuwa skrini imekuwa
+nyeusi kweli?
 
 58
-00:03:45.583 --> 00:03:46.993
-Tulisherehekea.
+00:03:52.292 --> 00:03:54.528
+Naam… tutapima mwanga wenyewe.
 
 59
-00:03:47.208 --> 00:03:48.390
-Kwa muda mfupi tu.
+00:03:54.688 --> 00:03:59.364
+Na kabla mtu hajapendekeza tuiangalie tu skrini…
+kwa bahati mbaya macho yetu hayana kasi ya
 
 60
-00:03:48.750 --> 00:03:50.530
-Kisha tukagundua matatizo mengine.
+00:03:59.364 --> 00:03:59.775
+kutosha.
 
 61
-00:03:50.958 --> 00:03:55.927
-Na kumbe Edin tayari ana nusu ya vifaa
-tunavyotaka kununua, kule chumbani kwake chini ya nyumba.
+00:03:59.975 --> 00:04:03.095
+Tutatumia vihisi viwili maalum vya mwanga
+vinavyoitwa fotodiodi.
 
 62
-00:03:56.125 --> 00:03:58.088
-Ameahidi kwenda kuangalia.
+00:04:03.235 --> 00:04:07.418
+Kimoja kitafuatilia skrini yenyewe, na kingine
+kitaangalia kama kuna mwanga unaovuja nje ya
 
 63
-00:03:58.416 --> 00:03:59.424
-Mwezi Aprili.
+00:04:07.418 --> 00:04:08.798
+kisanduku chetu cha majaribio.
+
+64
+00:04:08.978 --> 00:04:14.096
+Vihisi hivi hubadilisha mwanga kuwa ishara za
+umeme tunazoweza kupima kwa osiloskopu.
+
+65
+00:04:14.316 --> 00:04:19.696
+Maana kukata umeme na skrini kuwa nyeusi kweli
+kunaweza kutokea kwa nyakati tofauti kabisa.
+
+66
+00:04:19.926 --> 00:04:25.556
+Na tukirejesha umeme, lazima tuhakikishe taarifa
+zako za faragha hazionekani tena… hata kwa sehemu
+
+67
+00:04:25.556 --> 00:04:26.533
+ndogo ya sekunde.
+
+68
+00:04:26.868 --> 00:04:31.709
+Kama baadhi yenu mnavyojua, Mkurugenzi Mtendaji
+wetu hupenda kuiita SP mradi wake wa siri.
+
+69
+00:04:31.962 --> 00:04:37.162
+Inaonekana sasa anaficha sana mambo ya majaribio
+yetu ya maabara, kiasi kwamba hata mimi siwezi
+
+70
+00:04:37.162 --> 00:04:38.257
+kuwaambia kila kitu.
+
+71
+00:04:38.487 --> 00:04:45.645
+Lakini naweza kuwaambia kuwa tutatumia osiloskopu
+ya kitaalamu ya SIGLENT SDS6104A kufanya vipimo.
+
+72
+00:04:46.065 --> 00:04:48.896
+Natumaini kweli niliruhusiwa kutaja nambari ya
+modeli.
+
+73
+00:04:49.516 --> 00:04:51.235
+Dot… unaweza kuondoa sehemu hiyo, sivyo?

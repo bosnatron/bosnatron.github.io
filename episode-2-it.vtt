@@ -203,7 +203,7 @@ se aveva la scheda Adafruit con la sigla v2.1.
 
 42
 00:02:48.416 --> 00:02:51.001
-Ci hanno gentilmente mandato un altro link.
+Ci hanno gentilmente mandato un link.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -211,93 +211,129 @@ Ed eccola, proprio sul retro
 della scheda: la scritta STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Quindi, naturalmente, abbiamo scritto un’altra
-e-mail.
-
-45
-00:02:57.833 --> 00:02:59.635
-Stavolta in lituano.
-
-46
-00:03:00.000 --> 00:03:05.293
-A quanto pare mi occupo anche di acquisti
-internazionali e lingue straniere.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Nel frattempo, la nostra situazione
 finanziaria non è cambiata.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Beh… sono lieta di dire che la nostra
 situazione finanziaria è straordinariamente
 stabile.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Continuiamo a non avere soldi.
 
-50
-00:03:16.291 --> 00:03:22.118
-Siamo al punto che il nostro CEO mi ha chiesto
-di prestargli duecento euro.
-
-51
-00:03:22.333 --> 00:03:24.444
-Ha promesso di restituirmeli presto.
-
-52
-00:03:24.708 --> 00:03:25.933
-E cito…
-
-53
-00:03:26.250 --> 00:03:28.254
-Non così presto, ma abbastanza presto.
-
-54
-00:03:28.708 --> 00:03:31.852
-Ho inoltrato la richiesta all’ufficio
-finanziario.
-
-55
-00:03:32.083 --> 00:03:34.134
-Purtroppo non ne abbiamo uno.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Intanto Dot ha cercato i componenti, Codex ha
 scritto il software e io ho verificato il suo
 lavoro.
 
+48
+00:03:12.233 --> 00:03:17.615
+Ricordate quel piccolo display che abbiamo cercato
+in tutta Europa? Ora vi mostro dove va.
+
+49
+00:03:17.831 --> 00:03:20.634
+Signore e signori, ecco il G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Quaranta centimetri di ingegneria, e discutiamo
+ancora di uno schermo da un pollice.
+
+51
+00:03:25.679 --> 00:03:29.973
+Che cos’è un interblocco, e perché ci serve?
+
+52
+00:03:30.133 --> 00:03:34.504
+Immaginate di leggere qualcosa di privato sullo
+schermo. E poi salta la corrente. Oppure il
+
+53
+00:03:34.504 --> 00:03:35.416
+software si blocca.
+
+54
+00:03:35.647 --> 00:03:37.974
+Le vostre informazioni private potrebbero restare
+visibili.
+
+55
+00:03:38.214 --> 00:03:44.133
+Qui entra in gioco l’interblocco: una protezione
+hardware indipendente, progettata per scollegare
+
+56
+00:03:44.133 --> 00:03:48.953
+fisicamente alimentazione e dati dal display
+anche se il software non risponde.
+
 57
-00:03:40.916 --> 00:03:45.370
-Dopo diciannove revisioni abbiamo finalmente
-superato uno dei nostri più impegnativi
-controlli sul software.
+00:03:49.153 --> 00:03:52.122
+Ma come dimostriamo che lo schermo è diventato
+davvero buio?
 
 58
-00:03:45.583 --> 00:03:46.993
-Abbiamo festeggiato.
+00:03:52.292 --> 00:03:54.528
+Misureremo la luce stessa.
 
 59
-00:03:47.208 --> 00:03:48.390
-Per poco.
+00:03:54.688 --> 00:03:59.775
+Non basta guardare lo schermo. Purtroppo i nostri
+occhi non sono abbastanza veloci.
 
 60
-00:03:48.750 --> 00:03:50.530
-Poi abbiamo trovato altri problemi.
+00:03:59.975 --> 00:04:03.095
+Useremo due sensori di luce chiamati fotodiodi.
 
 61
-00:03:50.958 --> 00:03:55.927
-Ah, e da qualche parte in cantina Edin ha già
-metà dell’attrezzatura che vorremmo comprare.
+00:04:03.235 --> 00:04:08.798
+Uno controlla lo schermo; l’altro verifica se la
+luce esce dalla scatola di prova.
 
 62
-00:03:56.125 --> 00:03:58.088
-Ha promesso di andare a controllare.
+00:04:08.978 --> 00:04:14.096
+I sensori trasformano la luce in segnali
+elettrici misurabili con un oscilloscopio.
 
 63
-00:03:58.416 --> 00:03:59.424
-Ad aprile.
+00:04:14.316 --> 00:04:19.696
+Togliere la corrente e vedere lo schermo
+oscurarsi possono essere due momenti diversi.
+
+64
+00:04:19.926 --> 00:04:25.353
+Al ripristino della corrente, le informazioni
+private non devono riapparire, neanche per una
+
+65
+00:04:25.353 --> 00:04:26.533
+frazione di secondo.
+
+66
+00:04:26.868 --> 00:04:31.709
+Al nostro amministratore delegato piace chiamare
+SP il suo progetto segreto.
+
+67
+00:04:31.962 --> 00:04:38.257
+È così riservato sulle prove di laboratorio che
+nemmeno io posso raccontarvi tutto.
+
+68
+00:04:38.487 --> 00:04:45.645
+Per le misure useremo un oscilloscopio
+professionale SIGLENT SDS6104A.
+
+69
+00:04:46.065 --> 00:04:48.896
+Spero che potessi dire il numero di modello.
+
+70
+00:04:49.516 --> 00:04:51.235
+Dot… questo lo puoi tagliare, vero?

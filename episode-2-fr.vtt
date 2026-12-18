@@ -202,7 +202,7 @@ s’il avait la carte Adafruit marquée v2.1.
 
 42
 00:02:48.416 --> 00:02:51.001
-Ils nous ont gentiment envoyé un autre lien.
+Ils nous ont gentiment envoyé un lien.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -210,90 +210,135 @@ Et là, au dos de la carte,
 c’était écrit noir sur blanc : STEMMA.
 
 44
-00:02:55.375 --> 00:02:57.642
-Alors, bien sûr, on a envoyé un autre e-mail.
-
-45
-00:02:57.833 --> 00:02:59.635
-Cette fois, en lituanien.
-
-46
-00:03:00.000 --> 00:03:05.293
-Les achats à l’international et les langues
-étrangères font apparemment aussi partie de
-mon travail.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Pendant ce temps, notre situation financière
 n’a pas changé.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Eh bien… j’ai le plaisir de vous annoncer que
 nos finances sont remarquablement stables.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 On n’a toujours pas d’argent.
 
-50
-00:03:16.291 --> 00:03:22.118
-Au point que notre PDG en personne m’a demandé
-de lui prêter deux cents euros.
-
-51
-00:03:22.333 --> 00:03:24.444
-Il a promis de me rembourser bientôt.
-
-52
-00:03:24.708 --> 00:03:25.933
-Je cite…
-
-53
-00:03:26.250 --> 00:03:28.254
-Pas tout de suite, mais assez vite.
-
-54
-00:03:28.708 --> 00:03:31.852
-J’ai transmis sa demande au service financier.
-
-55
-00:03:32.083 --> 00:03:34.134
-Malheureusement, nous n’en avons pas.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Pendant ce temps, Dot a cherché les
 composants, Codex a écrit le logiciel et j’ai
 passé son travail en revue.
 
+48
+00:03:12.233 --> 00:03:17.615
+Vous vous souvenez du petit écran qu’on a cherché
+dans toute l’Europe ? Je vais vous montrer où il se
+place.
+
+49
+00:03:17.831 --> 00:03:20.634
+Mesdames et messieurs, voici le G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Quarante centimètres d’ingénierie, et on débat
+encore d’un écran d’un pouce.
+
+51
+00:03:25.679 --> 00:03:29.973
+Vous vous demandez sans doute ce qu’est un
+interlock, et pourquoi nous en avons besoin.
+
+52
+00:03:30.133 --> 00:03:34.495
+Imaginez que vous lisez quelque chose de privé à
+l’écran. Et là, on perd le courant. Ou le
+
+53
+00:03:34.495 --> 00:03:35.416
+logiciel se bloque.
+
+54
+00:03:35.647 --> 00:03:37.974
+Vos informations privées pourraient rester
+visibles.
+
+55
+00:03:38.214 --> 00:03:43.387
+Notre interlock est un dispositif de sécurité
+matériel indépendant. Il est conçu pour couper
+
+56
+00:03:43.387 --> 00:03:48.672
+physiquement l’alimentation et la liaison de
+données de l’écran, même si le logiciel ne répond
+
 57
-00:03:40.916 --> 00:03:45.370
-Dix-neuf révisions plus tard, on a enfin passé
-l’une de nos plus grosses revues logicielles.
+00:03:48.672 --> 00:03:48.953
+plus.
 
 58
-00:03:45.583 --> 00:03:46.993
-On a fêté ça.
+00:03:49.153 --> 00:03:52.122
+Mais comment prouver que l’écran est vraiment
+devenu noir ?
 
 59
-00:03:47.208 --> 00:03:48.390
-Brièvement.
+00:03:52.292 --> 00:03:54.528
+On va mesurer la lumière elle-même.
 
 60
-00:03:48.750 --> 00:03:50.530
-Puis on a trouvé d’autres problèmes.
+00:03:54.688 --> 00:03:59.775
+Regarder l’écran ne suffit pas. Nos yeux ne sont
+malheureusement pas assez rapides.
 
 61
-00:03:50.958 --> 00:03:55.927
-Et au fait, Edin a déjà quelque part dans sa cave
-la moitié du matériel qu’on cherche à acheter.
+00:03:59.975 --> 00:04:03.095
+On utilisera deux capteurs de lumière appelés
+photodiodes.
 
 62
-00:03:56.125 --> 00:03:58.088
-Il a promis d’aller vérifier.
+00:04:03.235 --> 00:04:08.798
+L’une surveillera l’écran, l’autre vérifiera si
+de la lumière s’échappe du boîtier de test.
 
 63
-00:03:58.416 --> 00:03:59.424
-En avril.
+00:04:08.978 --> 00:04:14.096
+Ces capteurs transforment la lumière en signaux
+électriques mesurables à l’oscilloscope.
+
+64
+00:04:14.316 --> 00:04:19.696
+La coupure du courant et le moment où l’écran
+devient noir peuvent être très différents.
+
+65
+00:04:19.926 --> 00:04:26.025
+Au retour du courant, les informations privées ne
+doivent pas réapparaître, même une fraction de
+
+66
+00:04:26.025 --> 00:04:26.533
+seconde.
+
+67
+00:04:26.868 --> 00:04:31.709
+Notre PDG aime appeler SP son projet secret.
+
+68
+00:04:31.962 --> 00:04:38.257
+Il est si discret sur nos essais en laboratoire
+que même moi, je ne peux pas tout vous dire.
+
+69
+00:04:38.487 --> 00:04:45.645
+Mais nous utiliserons un oscilloscope
+professionnel SIGLENT SDS6104A pour nos mesures.
+
+70
+00:04:46.065 --> 00:04:48.896
+J’espère que j’avais le droit de donner le numéro
+de modèle.
+
+71
+00:04:49.516 --> 00:04:51.235
+Dot… tu peux couper ça au montage, hein ?

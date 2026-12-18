@@ -203,7 +203,7 @@ kung may Adafruit board silang may markang v2.1.
 
 42
 00:02:48.416 --> 00:02:51.001
-Nagpadala naman sila ng ibang link.
+Nagpadala naman sila ng link.
 
 43
 00:02:51.375 --> 00:02:54.987
@@ -211,94 +211,153 @@ At ayun, malinaw na nakasulat ang STEMMA
 sa likod mismo ng board.
 
 44
-00:02:55.375 --> 00:02:57.642
-Kaya siyempre, nag-email kami ulit.
-
-45
-00:02:57.833 --> 00:02:59.635
-Sa wikang Lithuanian naman.
-
-46
-00:03:00.000 --> 00:03:05.293
-Mukhang kasama na rin sa trabaho ko ang
-pagbili sa ibang bansa at paggamit ng iba’t
-ibang wika.
-
-47
-00:03:05.500 --> 00:03:08.938
+00:02:55.208 --> 00:02:58.646
 Samantala, walang nagbago sa kalagayan ng
 pananalapi namin.
 
-48
-00:03:09.125 --> 00:03:13.835
+45
+00:02:58.833 --> 00:03:03.543
 Well… ikinalulugod kong ibalitang napakatatag
 pa rin ng pananalapi namin.
 
-49
-00:03:14.208 --> 00:03:15.835
+46
+00:03:03.916 --> 00:03:05.543
 Wala pa rin kaming pera.
 
-50
-00:03:16.291 --> 00:03:22.118
-Sa katunayan, umabot sa puntong ang CEO na
-mismo ang nakiusap na pahiramin ko siya ng 200
-euro.
-
-51
-00:03:22.333 --> 00:03:24.444
-Nangako siyang ibabalik niya agad ang pera.
-
-52
-00:03:24.708 --> 00:03:25.933
-Ito mismo ang sabi niya…
-
-53
-00:03:26.250 --> 00:03:28.254
-“Hindi ganoon kaagad, pero malapit na.”
-
-54
-00:03:28.708 --> 00:03:31.852
-Isinumite ko ang aplikasyon niya sa
-departamento ng pananalapi.
-
-55
-00:03:32.083 --> 00:03:34.134
-Ang problema, wala kaming ganoong
-departamento.
-
-56
-00:03:34.541 --> 00:03:40.772
+47
+00:03:05.791 --> 00:03:12.022
 Samantala, si Dot ang nagsasaliksik ng mga
 piyesa, si Codex ang nagsusulat ng software,
 at ako ang sumusuri sa gawa ni Codex.
 
+48
+00:03:12.233 --> 00:03:17.615
+Naaalala n’yo ang maliit na screen na hinanap namin
+sa buong Europe? Ipapakita ko kung saan ito
+ilalagay.
+
+49
+00:03:17.831 --> 00:03:20.634
+Mga binibini at ginoo, ito ang G1 Interlock.
+
+50
+00:03:20.771 --> 00:03:24.944
+Apatnapung sentimetro ng engineering, at
+pinagtatalunan pa rin namin ang isang one-inch na
+screen.
+
+51
+00:03:25.679 --> 00:03:29.973
+Baka nagtataka kayo: ano ba ang interlock, at
+bakit natin ito kailangan?
+
+52
+00:03:30.133 --> 00:03:33.882
+Isipin n’yong may binabasa kayong pribadong
+impormasyon sa screen. Tapos nawalan tayo ng
+
+53
+00:03:33.882 --> 00:03:35.416
+kuryente. O nag-freeze ang software.
+
+54
+00:03:35.647 --> 00:03:37.974
+Baka nakikita pa rin sa screen ang pribadong
+impormasyon ninyo.
+
+55
+00:03:38.214 --> 00:03:44.072
+Diyan papasok ang interlock. Isa itong hiwalay na
+safety device na dinisenyong putulin mismo ang
+
+56
+00:03:44.072 --> 00:03:48.953
+kuryente at koneksyon ng data sa display, kahit
+hindi na tumutugon ang software.
+
 57
-00:03:40.916 --> 00:03:45.370
-Matapos ang 19 na rebisyon, nakapasa rin kami
-sa isa sa pinakamalalaki naming pagsusuri ng
-software.
+00:03:49.153 --> 00:03:52.122
+Pero paano natin mapapatunayang talagang dumilim
+na ang display?
 
 58
-00:03:45.583 --> 00:03:46.993
-Nagdiwang kami.
+00:03:52.292 --> 00:03:54.528
+Susukatin natin mismo ang liwanag.
 
 59
-00:03:47.208 --> 00:03:48.390
-Saglit lang.
+00:03:54.688 --> 00:03:59.775
+Bago may magsabing tingnan na lang ang screen,
+hindi ganoon kabilis ang ating mga mata.
 
 60
-00:03:48.750 --> 00:03:50.530
-Tapos may nakita kaming iba pang problema.
+00:03:59.975 --> 00:04:03.095
+Gagamit tayo ng dalawang sensor ng liwanag na
+tinatawag na photodiode.
 
 61
-00:03:50.958 --> 00:03:55.927
-At oo nga pala, nasa basement na ni Edin
-ang kalahati ng kagamitang balak nating bilhin.
+00:04:03.235 --> 00:04:08.185
+Babantayan ng isa ang display. Titiyakin naman ng
+isa kung may liwanag na tumatagas mula sa kahon
 
 62
-00:03:56.125 --> 00:03:58.088
-Nangako siyang hahanapin niya.
+00:04:08.185 --> 00:04:08.798
+ng pagsubok.
 
 63
-00:03:58.416 --> 00:03:59.424
-Sa Abril.
+00:04:08.978 --> 00:04:13.485
+Ginagawang electrical signal ng mga sensor ang
+liwanag. Masusukat natin ang mga signal gamit ang
+
+64
+00:04:13.485 --> 00:04:14.096
+oscilloscope.
+
+65
+00:04:14.316 --> 00:04:19.327
+Kasi maaaring magkaiba ang sandaling pinutol ang
+kuryente at ang sandaling tuluyang dumilim ang
+
+66
+00:04:19.327 --> 00:04:19.696
+screen.
+
+67
+00:04:19.926 --> 00:04:24.529
+At pagbalik ng kuryente, kailangan nating
+tiyaking hindi muling lalabas ang pribadong
+
+68
+00:04:24.529 --> 00:04:26.533
+impormasyon ninyo, kahit saglit lang.
+
+69
+00:04:26.868 --> 00:04:31.709
+Alam na siguro ng ilan sa inyo na mahilig tawagin
+ng CEO namin ang SP na sikreto niyang proyekto.
+
+70
+00:04:31.962 --> 00:04:36.908
+At mukhang pati ang mga pagsubok namin sa
+laboratoryo, sobrang sikreto na limitado kahit
+
+71
+00:04:36.908 --> 00:04:38.257
+ang puwede kong sabihin.
+
+72
+00:04:38.487 --> 00:04:44.524
+Pero ito ang puwede kong sabihin: gagamit kami ng
+propesyonal na oscilloscope na SIGLENT SDS6104A
+
+73
+00:04:44.524 --> 00:04:45.645
+para sa mga sukat.
+
+74
+00:04:46.065 --> 00:04:48.896
+Sana puwedeng banggitin ang model number.
+
+75
+00:04:49.516 --> 00:04:51.235
+Dot… puwedeng tanggalin ’yung bahaging ’yon, ’di
+ba?
