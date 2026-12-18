@@ -145,19 +145,38 @@
     }
     .linux-back:hover, .linux-back:focus-visible { background: rgba(105, 184, 111, .18); }
     .topic-bar { padding-left: 86px; }
-    .about-link {
-      position: absolute; top: 17px; right: 83px; z-index: 6;
+    .project-header {
+      display: flex; align-items: center; flex-wrap: wrap;
+      column-gap: clamp(24px, 3vw, 48px); row-gap: 8px;
+      min-height: 80px;
+    }
+    .project-title { flex: 0 0 auto; }
+    .episode-links { display: flex; flex-wrap: wrap; gap: 8px; }
+    .episode-link {
       display: inline-flex; align-items: center; justify-content: center;
-      box-sizing: border-box; min-height: 48px; padding: 0 13px;
+      box-sizing: border-box; min-height: 44px; padding: 0 13px;
       border: 1px solid rgba(242,207,115,.65); border-radius: 24px;
-      color: #F2CF73; text-decoration: none; white-space: nowrap;
-      font: 700 12px/1 Arial, sans-serif; letter-spacing: .09em;
+      background: transparent; color: #F2CF73;
+      text-decoration: none; white-space: nowrap;
+      font: 700 12px/1 Arial, sans-serif; letter-spacing: .07em;
       pointer-events: auto;
     }
-    .about-link:hover, .about-link:focus-visible { background: rgba(242,207,115,.17); }
-    @media (max-width: 410px) {
-      .about-link { top: calc(100% + 8px); right: 22px; min-height: 44px; background: #D40000; }
-      .about-link:hover, .about-link:focus-visible { background: #A90000; }
+    a.episode-link:hover, a.episode-link:focus-visible { background: rgba(242,207,115,.17); }
+    .episode-link:disabled { border-color: #5f6964; color: #bbc4bf; cursor: not-allowed; opacity: .8; }
+    @media (max-width: 800px) {
+      .project-header { padding: 6px 0 10px; }
+      .episode-links { flex-basis: 100%; }
+    }
+    @media (max-width: 470px) {
+      .topic-bar { padding-left: 68px; padding-right: 10px; }
+      .linux-back { left: 12px; width: 42px; height: 42px; }
+      .episode-links { gap: 6px; }
+      .episode-link { padding: 0 6px; font-size: 11px; letter-spacing: .03em; }
+    }
+    @media (max-width: 560px) and (max-height: 520px) {
+      .download-stage { top: 244px; transform: translateX(-50%); }
+      body { overflow-y: auto; }
+      .credit { position: relative; margin-top: 460px; left: auto; right: auto; padding: 0 16px; }
     }
   </style>
 </head>
@@ -165,9 +184,19 @@
   <div class="sunlight" aria-hidden="true"></div>
   <header class="topic-bar" aria-label="Bright Vale project testing header">
     <a class="linux-back" href="index.html" aria-label="Back to Windows testing page" title="Back to Windows page">←</a>
-    <a class="about-link" href="episode-1.html">EPISODE-1</a>
-    <h1 class="topic-heading">EDIN'S PROJECT</h1>
-    <p class="topic-details"><span>BRIGHT VALE</span><span>PERSONAL ASSISTANT</span><span>LINUX TEST EDITION 2026</span></p>
+    <div class="project-header">
+      <div class="project-title">
+        <h1 class="topic-heading">EDIN'S PROJECT</h1>
+        <p class="topic-details"><span>BRIGHT VALE</span><span>PERSONAL ASSISTANT</span><span>LINUX TEST EDITION 2026</span></p>
+      </div>
+      <nav class="episode-links" aria-label="BOSNATRON episodes">
+        <a class="episode-link" href="episode-1.html">EPISODE-1</a>
+        <button class="episode-link" type="button" disabled aria-label="Episode 2, coming soon">EPISODE-2</button>
+        <button class="episode-link" type="button" disabled aria-label="Episode 3, coming soon">EPISODE-3</button>
+        <button class="episode-link" type="button" disabled aria-label="Episode 4, coming soon">EPISODE-4</button>
+        <button class="episode-link" type="button" disabled aria-label="Episode 5, coming soon">EPISODE-5</button>
+      </nav>
+    </div>
   </header>
   <svg id="gearField" class="gear-field" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
   <section class="download-stage" aria-labelledby="download-name">
