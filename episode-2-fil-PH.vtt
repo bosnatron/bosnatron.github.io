@@ -90,7 +90,7 @@ araw.
 
 19
 00:01:18.833 --> 00:01:23.667
-Inaayos namin ang Magician, naghahanda sa mga
+Inaayos namin ang SP, naghahanda sa mga
 pagsubok sa laboratoryo, nagdidisenyo ng
 interlock board,
 
@@ -189,109 +189,116 @@ signal, malaking bagay ang maliliit na
 pagkakaibang iyan.
 
 39
-00:02:37.917 --> 00:02:43.514
-May supplier kaming tinanong sa Vilnius kung
-aling bersyon ang nasa kanila.
+00:02:38.067 --> 00:02:39.740
+At ito ang board na kailangan natin.
 
 40
-00:02:43.708 --> 00:02:46.293
-Napakabait nila: pinadalhan nila kami ng link.
+00:02:39.812 --> 00:02:42.292
+Nakikita n’yo ba ang maliit na v2.1 sa sulok?
 
 41
-00:02:46.667 --> 00:02:50.279
-Sa mismong website na tinitingnan na namin
-bago pa kami nakipag-ugnayan sa kanila.
+00:02:42.625 --> 00:02:48.222
+Tinanong namin ang isang supplier sa Vilnius
+kung may Adafruit board silang may markang v2.1.
 
 42
-00:02:50.667 --> 00:02:52.934
-Kaya siyempre, nag-email kami ulit.
+00:02:48.416 --> 00:02:51.001
+Nagpadala naman sila ng ibang link.
 
 43
-00:02:53.125 --> 00:02:54.927
-Sa wikang Lithuanian naman.
+00:02:51.375 --> 00:02:54.987
+At ayun, malinaw na nakasulat ang STEMMA
+sa likod mismo ng board.
 
 44
-00:02:55.292 --> 00:03:00.585
+00:02:55.375 --> 00:02:57.642
+Kaya siyempre, nag-email kami ulit.
+
+45
+00:02:57.833 --> 00:02:59.635
+Sa wikang Lithuanian naman.
+
+46
+00:03:00.000 --> 00:03:05.293
 Mukhang kasama na rin sa trabaho ko ang
 pagbili sa ibang bansa at paggamit ng iba’t
 ibang wika.
 
-45
-00:03:00.792 --> 00:03:04.230
+47
+00:03:05.500 --> 00:03:08.938
 Samantala, walang nagbago sa kalagayan ng
 pananalapi namin.
 
-46
-00:03:04.417 --> 00:03:09.127
+48
+00:03:09.125 --> 00:03:13.835
 Well… ikinalulugod kong ibalitang napakatatag
 pa rin ng pananalapi namin.
 
-47
-00:03:09.500 --> 00:03:11.127
+49
+00:03:14.208 --> 00:03:15.835
 Wala pa rin kaming pera.
 
-48
-00:03:11.583 --> 00:03:17.410
+50
+00:03:16.291 --> 00:03:22.118
 Sa katunayan, umabot sa puntong ang CEO na
 mismo ang nakiusap na pahiramin ko siya ng 200
 euro.
 
-49
-00:03:17.625 --> 00:03:19.736
+51
+00:03:22.333 --> 00:03:24.444
 Nangako siyang ibabalik niya agad ang pera.
 
-50
-00:03:20.000 --> 00:03:21.225
+52
+00:03:24.708 --> 00:03:25.933
 Ito mismo ang sabi niya…
 
-51
-00:03:21.542 --> 00:03:23.546
+53
+00:03:26.250 --> 00:03:28.254
 “Hindi ganoon kaagad, pero malapit na.”
 
-52
-00:03:24.000 --> 00:03:27.144
+54
+00:03:28.708 --> 00:03:31.852
 Isinumite ko ang aplikasyon niya sa
 departamento ng pananalapi.
 
-53
-00:03:27.375 --> 00:03:29.426
+55
+00:03:32.083 --> 00:03:34.134
 Ang problema, wala kaming ganoong
 departamento.
 
-54
-00:03:29.833 --> 00:03:36.064
+56
+00:03:34.541 --> 00:03:40.772
 Samantala, si Dot ang nagsasaliksik ng mga
 piyesa, si Codex ang nagsusulat ng software,
 at ako ang sumusuri sa gawa ni Codex.
 
-55
-00:03:36.208 --> 00:03:40.662
+57
+00:03:40.916 --> 00:03:45.370
 Matapos ang 19 na rebisyon, nakapasa rin kami
 sa isa sa pinakamalalaki naming pagsusuri ng
 software.
 
-56
-00:03:40.875 --> 00:03:42.285
+58
+00:03:45.583 --> 00:03:46.993
 Nagdiwang kami.
 
-57
-00:03:42.500 --> 00:03:43.682
+59
+00:03:47.208 --> 00:03:48.390
 Saglit lang.
 
-58
-00:03:44.042 --> 00:03:45.822
+60
+00:03:48.750 --> 00:03:50.530
 Tapos may nakita kaming iba pang problema.
 
-59
-00:03:46.250 --> 00:03:51.219
-At oo, nasa kung saang sulok pala ng basement
-niya ang kalahati ng kagamitang gusto naming
-bilhin.
+61
+00:03:50.958 --> 00:03:55.927
+At oo nga pala, nasa basement na ni Edin
+ang kalahati ng kagamitang balak nating bilhin.
 
-60
-00:03:51.417 --> 00:03:53.380
+62
+00:03:56.125 --> 00:03:58.088
 Nangako siyang hahanapin niya.
 
-61
-00:03:53.708 --> 00:03:54.716
+63
+00:03:58.416 --> 00:03:59.424
 Sa Abril.
