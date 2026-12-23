@@ -1,0 +1,191 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.160
+Epizoda 3.
+
+00:00:01.540 --> 00:00:02.720
+Pozdrav svima.
+
+00:00:03.060 --> 00:00:04.350
+Prije svega…
+
+00:00:04.680 --> 00:00:07.830
+Dot, gledala sam Epizodu 2. Ostavio si taj dio.
+
+00:00:08.580 --> 00:00:12.120
+Pa, kad svi već znaju koji
+osciloskop namjeravamo koristiti,
+
+00:00:12.320 --> 00:00:14.330
+možemo vam ispričati šta se zatim dogodilo.
+
+00:00:14.780 --> 00:00:20.170
+Dok smo razvijali softver za snimanje signala
+i HTML preglednik za naš A4 interlock sistem,
+
+00:00:20.260 --> 00:00:23.360
+odlučili smo istražiti mogućnosti osciloskopa
+
+00:00:23.360 --> 00:00:25.840
+koji je bio dostupan u laboratoriji
+koja nam je ponudila svoju opremu.
+
+00:00:25.840 --> 00:00:28.460
+Posjetili smo zvaničnu web-stranicu SIGLENT-a,
+
+00:00:28.740 --> 00:00:32.150
+gdje smo otkrili da je za preuzimanje
+dostupno više verzija firmvera,
+
+00:00:32.460 --> 00:00:35.350
+uključujući verziju 2.0.6.14,
+
+00:00:35.580 --> 00:00:38.700
+za seriju SDS6000A, kojoj pripada
+
+00:00:38.700 --> 00:00:42.590
+i naš predloženi model, SIGLENT SDS6104A.
+
+00:00:42.900 --> 00:00:44.030
+Odlične vijesti!
+
+00:00:44.520 --> 00:00:49.850
+Međutim, tokom daljnjeg istraživanja naišli
+smo na još jedan prilično neugodan problem.
+
+00:00:50.160 --> 00:00:53.340
+Za naš eksperiment potreban nam je
+pristup prvim snimljenim uzorcima
+
+00:00:53.400 --> 00:00:55.780
+dok se snimanje nastavlja bez prekida.
+
+00:00:56.020 --> 00:01:01.480
+Naš prvobitni eksperimentalni postupak bio
+je osmišljen za Digilent Analog Discovery 3,
+
+00:01:01.760 --> 00:01:03.610
+poznatiji kao AD3.
+
+00:01:04.080 --> 00:01:08.990
+Uređaj od 380 dolara sa svime što smo
+očekivali da će nam trebati za eksperiment.
+
+00:01:09.640 --> 00:01:12.480
+Pa ko bi, pobogu, pomislio da
+će nas profesionalni osciloskop
+
+00:01:12.580 --> 00:01:17.300
+poput SIGLENT SDS6104A,
+vrijedan više od 8.000 dolara,
+
+00:01:17.760 --> 00:01:21.990
+ostaviti bez funkcije prijenosa uživo
+koja nam je potrebna za eksperiment?
+
+00:01:23.620 --> 00:01:26.270
+Pa, sigurno niko u BOSNATRON-u.
+
+00:01:27.000 --> 00:01:30.430
+I odjednom smo ponovo razgovarali o AD3.
+
+00:01:30.880 --> 00:01:33.610
+Mnogo toga se promijenilo
+od naše posljednje epizode.
+
+00:01:34.320 --> 00:01:35.590
+Naš softver je napredovao.
+
+00:01:36.280 --> 00:01:38.850
+Naša inženjerska dokumentacija
+znatno se proširila.
+
+00:01:38.850 --> 00:01:42.090
+Naš tim je proveo hiljade dodatnih testova.
+
+00:01:42.780 --> 00:01:45.170
+Međutim, dvije stvari ostale su potpuno iste.
+
+00:01:45.960 --> 00:01:47.580
+Naša finansijska situacija.
+
+00:01:47.700 --> 00:01:50.030
+I cijena AD3.
+
+00:01:50.720 --> 00:01:55.430
+Srećom, prije nego što je naš direktor stigao
+izraziti oduševljenje ovim razvojem događaja,
+
+00:01:55.860 --> 00:01:57.070
+dogodilo se nešto drugo.
+
+00:01:57.560 --> 00:02:01.090
+Dok smo pokušavali saznati kako
+pristupiti prvim sekundama našeg snimka,
+
+00:02:01.380 --> 00:02:05.110
+otkrili smo da neki od vas nisu mogli
+pristupiti ni prvim sekundama naših epizoda.
+
+00:02:06.860 --> 00:02:08.790
+Da, to je naša web-stranica.
+
+00:02:09.580 --> 00:02:12.720
+Dok je cijeli tim BOSNATRON-a
+radio na tehnologiji
+
+00:02:12.940 --> 00:02:15.190
+namijenjenoj zaštiti privatnih podataka ljudi,
+
+00:02:15.400 --> 00:02:18.630
+Google Safe Browsing označio je
+našu web-stranicu kao obmanjujuću.
+
+00:02:19.580 --> 00:02:22.990
+Oni koji su gledali naš uvodni
+video možda se sjećaju šta se događa
+
+00:02:23.360 --> 00:02:26.150
+kada naš direktor polako spusti svoj Dr Pepper.
+
+00:02:26.840 --> 00:02:29.330
+Pa… uradio je to ponovo.
+
+00:02:29.800 --> 00:02:31.950
+Naš direktor izgubio je prisebnost.
+
+00:02:32.800 --> 00:02:34.630
+Naravno, na vrlo profesionalan način.
+
+00:02:35.620 --> 00:02:38.630
+Edin je odmah kontaktirao
+Google, zatražio objašnjenje
+
+00:02:39.080 --> 00:02:42.310
+i upozorio da će poduzeti pravne korake
+ako upozorenje ne bude uklonjeno.
+
+00:02:43.140 --> 00:02:48.350
+Izgleda da će se Google upoznati s jednim od
+temeljnih inženjerskih principa BOSNATRON-a.
+
+00:02:49.220 --> 00:02:50.550
+Dokazi iznad pretpostavki.
+
+00:02:51.880 --> 00:02:56.460
+Zanimljivo je da smo tokom cijelog ovog
+istraživanja ipak otkrili jedan signal upozorenja
+
+00:02:56.620 --> 00:02:59.220
+koji je svaki član našeg tima mogao
+prepoznati u stvarnom vremenu,
+
+00:02:59.320 --> 00:03:03.550
+bez osciloskopa, dodatnog firmvera ili
+specijalizirane opreme za snimanje.
+
+00:03:04.540 --> 00:03:05.450
+Dot…
+
+00:03:05.900 --> 00:03:07.940
+Ovaj put ostavi taj dio.

@@ -1,0 +1,254 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.160
+Episodio 3.
+
+2
+00:00:01.540 --> 00:00:02.720
+Hola a todos.
+
+3
+00:00:03.060 --> 00:00:04.350
+Antes que nada…
+
+4
+00:00:04.680 --> 00:00:07.830
+Dot, vi el episodio 2. Lo dejaste ahí.
+
+5
+00:00:08.580 --> 00:00:12.120
+Bueno, como todos saben qué
+osciloscopio pensamos usar,
+
+6
+00:00:12.320 --> 00:00:14.330
+podemos contarles lo que pasó después.
+
+7
+00:00:14.780 --> 00:00:20.170
+Mientras desarrollábamos el software de registro del hardware
+y el visor HTML de nuestro sistema de enclavamiento A4,
+
+8
+00:00:20.260 --> 00:00:23.360
+decidimos estudiar las
+capacidades del osciloscopio
+
+9
+00:00:23.360 --> 00:00:25.840
+disponible en el laboratorio que
+nos había ofrecido sus equipos.
+
+10
+00:00:25.840 --> 00:00:28.460
+Visitamos la web oficial de SIGLENT,
+
+11
+00:00:28.740 --> 00:00:32.150
+donde descubrimos varias versiones de
+firmware disponibles para descargar,
+
+12
+00:00:32.460 --> 00:00:35.350
+incluida la versión 2.0.6.14,
+
+13
+00:00:35.580 --> 00:00:38.700
+para la serie SDS6000A, que incluye
+
+14
+00:00:38.700 --> 00:00:42.590
+nuestro modelo propuesto, el SIGLENT SDS6104A.
+
+15
+00:00:42.900 --> 00:00:44.030
+¡Excelentes noticias!
+
+16
+00:00:44.520 --> 00:00:49.850
+Sin embargo, al continuar nuestra investigación,
+nos encontramos con otro problema bastante incómodo.
+
+17
+00:00:50.160 --> 00:00:53.340
+Para nuestro experimento, necesitamos
+acceder a las primeras muestras registradas
+
+18
+00:00:53.400 --> 00:00:55.780
+mientras el registro
+continúa sin interrupciones.
+
+19
+00:00:56.020 --> 00:01:01.480
+Nuestro procedimiento experimental se había diseñado
+originalmente en torno al Digilent Analog Discovery 3,
+
+20
+00:01:01.760 --> 00:01:03.610
+conocido como AD3.
+
+21
+00:01:04.080 --> 00:01:08.990
+Un dispositivo de 380 dólares con todo lo que
+esperábamos necesitar para nuestro experimento.
+
+22
+00:01:09.640 --> 00:01:12.480
+¿Quién habría imaginado que
+un osciloscopio profesional
+
+23
+00:01:12.580 --> 00:01:17.300
+como el SIGLENT SDS6104A,
+de más de 8.000 dólares,
+
+24
+00:01:17.760 --> 00:01:21.990
+carecería justo de la transmisión en directo
+que necesitábamos para nuestro experimento?
+
+25
+00:01:23.620 --> 00:01:26.270
+Bueno, desde luego nadie en BOSNATRON.
+
+26
+00:01:27.000 --> 00:01:30.430
+Y de repente, volvimos a hablar del AD3.
+
+27
+00:01:30.880 --> 00:01:33.610
+Mucho había cambiado desde
+nuestro último episodio.
+
+28
+00:01:34.320 --> 00:01:35.590
+Nuestro software había mejorado.
+
+29
+00:01:36.280 --> 00:01:38.850
+Nuestra documentación técnica
+había crecido considerablemente.
+
+30
+00:01:38.850 --> 00:01:42.090
+Nuestro equipo había realizado
+miles de pruebas adicionales.
+
+31
+00:01:42.780 --> 00:01:45.170
+Sin embargo, dos cosas
+seguían exactamente igual.
+
+32
+00:01:45.960 --> 00:01:47.580
+Nuestra situación financiera.
+
+33
+00:01:47.700 --> 00:01:50.030
+Y el precio del AD3.
+
+34
+00:01:50.720 --> 00:01:55.430
+Por suerte, antes de que nuestro director ejecutivo
+pudiera expresar su entusiasmo por esta novedad,
+
+35
+00:01:55.860 --> 00:01:57.070
+ocurrió algo más.
+
+36
+00:01:57.560 --> 00:02:01.090
+Mientras intentábamos averiguar cómo acceder
+a los primeros segundos de nuestro registro,
+
+37
+00:02:01.380 --> 00:02:05.110
+descubrimos que algunos de ustedes ni siquiera podían
+acceder a los primeros segundos de nuestros episodios.
+
+38
+00:02:06.860 --> 00:02:08.790
+Sí, esa es nuestra página web.
+
+39
+00:02:09.580 --> 00:02:12.720
+Mientras todo el equipo de BOSNATRON
+trabajaba en una tecnología
+
+40
+00:02:12.940 --> 00:02:15.190
+diseñada para proteger la
+información privada de las personas,
+
+41
+00:02:15.400 --> 00:02:18.630
+Google Safe Browsing había
+clasificado nuestra web como engañosa.
+
+42
+00:02:19.580 --> 00:02:22.990
+Quienes vieron nuestro vídeo de
+introducción quizá recuerden lo que ocurre
+
+43
+00:02:23.360 --> 00:02:26.150
+cuando nuestro director ejecutivo
+deja lentamente su Dr Pepper.
+
+44
+00:02:26.840 --> 00:02:29.330
+Bueno… lo hizo de nuevo.
+
+45
+00:02:29.800 --> 00:02:31.950
+Nuestro director ejecutivo
+perdió la compostura.
+
+46
+00:02:32.800 --> 00:02:34.630
+De forma muy profesional, por supuesto.
+
+47
+00:02:35.620 --> 00:02:38.630
+Edin contactó de inmediato con
+Google, exigió una explicación
+
+48
+00:02:39.080 --> 00:02:42.310
+y advirtió que tomaría medidas
+legales si no retiraban la alerta.
+
+49
+00:02:43.140 --> 00:02:48.350
+Al parecer, Google estaba a punto de conocer uno de los
+principios fundamentales de ingeniería de BOSNATRON.
+
+50
+00:02:49.220 --> 00:02:50.550
+Las pruebas por encima de las suposiciones.
+
+51
+00:02:51.880 --> 00:02:56.460
+Curiosamente, durante toda esta
+investigación, descubrimos una señal de alerta
+
+52
+00:02:56.620 --> 00:02:59.220
+que todos los miembros de nuestro
+equipo podían detectar en tiempo real,
+
+53
+00:02:59.320 --> 00:03:03.550
+sin osciloscopio, firmware adicional
+ni equipos de registro especializados.
+
+54
+00:03:04.540 --> 00:03:05.450
+Dot…
+
+55
+00:03:05.900 --> 00:03:07.940
+Esta vez, deja esa parte.
+
