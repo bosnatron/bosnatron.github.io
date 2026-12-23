@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#D40000">
+  <title>EPISODE-3 · Live Streaming (Signals) | BOSNATRON</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, sans-serif; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; min-block-size: 100svh;
+      display: grid; grid-template-rows: auto 1fr;
+      background-color: #E4B749;
+      background-image:
+        linear-gradient(to right, rgba(90, 61, 26, .085) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(90, 61, 26, .085) 1px, transparent 1px);
+      background-size: 8px 8px;
+    }
+    header {
+      padding: 18px clamp(16px, 4vw, 40px);
+      background: #D40000; color: #F2CF73;
+      box-shadow: 0 2px 8px rgba(60, 29, 12, .15);
+    }
+    h1 {
+      margin: 0; letter-spacing: .06em;
+      font: 300 clamp(20px, 3.15vw, 30px)/1.2 "Helvetica Neue", "Segoe UI Light", Arial, sans-serif;
+    }
+    main { display: grid; place-items: center; padding: clamp(12px, 3vw, 32px); }
+    .player {
+      position: relative; width: min(100%, 1400px);
+      max-width: 138.666vh; max-inline-size: 138.666svh;
+      line-height: 0; background: #171410; border-radius: 10px;
+      box-shadow: 0 8px 25px rgba(60, 29, 12, .2);
+    }
+    video {
+      display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+      object-fit: contain; background: #171410; border-radius: 10px;
+      border: 1px solid rgba(90, 61, 26, .55);
+    }
+    .player-actions {
+      position: absolute; z-index: 1; top: 10px; right: 10px;
+      display: flex; gap: 8px;
+    }
+    .player-action {
+      box-sizing: border-box; display: inline-grid; place-items: center;
+      width: 44px; height: 44px; padding: 0;
+      border: 1px solid #F2CF73; border-radius: 50%;
+      color: #FFF3D2; background: #171410e8; text-decoration: none;
+      font: 25px/1 Arial, sans-serif; cursor: pointer;
+    }
+    .player-action[hidden] { display: none; }
+    .player-action:hover { background: #4e3922; }
+    .player-action:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+    .player:fullscreen {
+      width: 100%; height: 100%; max-width: none; max-inline-size: none;
+      display: grid; place-items: center; border-radius: 0;
+    }
+    .player:fullscreen video { width: 100%; height: 100%; border: 0; border-radius: 0; }
+    .player:fullscreen .player-actions {
+      top: max(10px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right));
+    }
+  </style>
+</head>
+<body>
+  <header><h1>EPISODE-3 · Live Streaming (Signals)</h1></header>
+  <main>
+    <div class="player" id="opening-player">
+      <video controls playsinline preload="metadata" poster="episode-3-poster.jpg"
+             width="960" height="540" aria-label="BOSNATRON Episode 3: Live Streaming (Signals)">
+        <source src="bosnatron-episode-3.mp4?v=20261223-edin" type="video/mp4">
+        Your browser cannot play this video.
+      </video>
+      <div class="player-actions">
+        <button class="player-action" id="opening-fullscreen" type="button"
+                aria-label="Enter fullscreen" title="Fullscreen" hidden>⛶</button>
+        <a class="player-action" id="opening-close" href="linux.html"
+           aria-label="Close video and return to Linux page" title="Close video">×</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (() => {
+      const player = document.getElementById('opening-player');
+      const video = player.querySelector('video');
+      const close = document.getElementById('opening-close');
+      const fullscreen = document.getElementById('opening-fullscreen');
+      const stop = () => {
+        video.pause();
+        if (video.readyState > 0) video.currentTime = 0;
+      };
+      if (document.fullscreenEnabled && typeof player.requestFullscreen === 'function') {
+        fullscreen.hidden = false;
+        video.controlsList?.add('nofullscreen');
+        fullscreen.addEventListener('click', async () => {
+          try {
+            if (document.fullscreenElement === player) await document.exitFullscreen();
+            else await player.requestFullscreen();
+          } catch {
+            video.controlsList?.remove('nofullscreen');
+            fullscreen.hidden = true;
+          }
+        });
+        document.addEventListener('fullscreenchange', () => {
+          const label = document.fullscreenElement === player ? 'Exit fullscreen' : 'Enter fullscreen';
+          fullscreen.setAttribute('aria-label', label);
+          fullscreen.title = label;
+        });
+      }
+      close.addEventListener('click', event => {
+        if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+        stop();
+        if (document.fullscreenElement) {
+          event.preventDefault();
+          document.exitFullscreen().catch(() => {}).finally(() => location.assign(close.href));
+        }
+      });
+      window.addEventListener('pagehide', stop);
+    })();
+  </script>
+  <dialog id="subtitle-gate" class="subtitle-gate" aria-labelledby="subtitle-heading" aria-describedby="subtitle-help">
+    <h2 id="subtitle-heading">Choose subtitles</h2>
+    <p id="subtitle-help">Select a language or continue without subtitles.</p>
+    <button type="button" class="subtitle-off" autofocus>No subtitles</button>
+    <div class="subtitle-choices"></div>
+  </dialog>
+</body>
+</html>
